@@ -1,0 +1,1001 @@
+student_id,first_name,last_name,age,gender,city,education_level,field_of_study,study_hours_per_day,attendance_rate,absences,math_score,physics_score,computer_science_score,language_score,final_grade
+1001,Hiba,Naciri,18.0,Male,Al Hoceima,Preparatory,Mathematics,5.6,91.8,1.0,20.0,19.0,19.8,20.0,19.7
+1002,Aya,Chraibi,24.0,Male,Driouch,Master,Mathematics,3.6,86.4,5.0,19.2,18.2,18.1,18.5,18.5
+1003,Lina,Idrissi,23.0,Female,Driouch,Preparatory,Mathematics,4.4,89.0,4.0,20.0,20.0,20.0,10.5,17.6
+1004,Adam,Naciri,21.0,Female,Berkane,Preparatory,Physics,3.4,94.3,2.0,18.1,20.0,20.0,16.7,18.7
+1005,Sara,Tazi,21.0,Female,Taza,Master,Physics,3.2,75.3,7.0,15.8,19.8,16.9,18.5,17.8
+1006,Youssef,Chraibi,25.0,Female,Oujda,Bachelor,Economics,2.3,95.5,2.0,20.0,20.0,16.9,17.7,18.6
+1007,Hiba,Chraibi,18.0,Female,Oujda,Bachelor,Economics,4.1,68.5,11.0,13.3,13.8,16.7,19.0,15.7
+1008,Hamza,Tazi,24.0,Female,Al Hoceima,Master,Mathematics,2.2,88.9,7.0,15.1,,13.0,13.3,13.1
+1009,Imane,Bennani,19.0,Female,Rabat,Bachelor,Computer Science,4.5,87.1,4.0,15.1,13.7,14.8,15.4,14.7
+1010,Mehdi,Berrada,18.0,Female,Oujda,Master,Economics,5.1,77.6,8.0,17.9,12.7,16.7,9.2,14.1
+1011,Lina,Zerouali,22.0,Female,Fes,Master,Computer Science,4.0,84.7,3.0,10.9,6.1,12.9,12.5,10.6
+1012,Adam,El Fassi,26.0,Male,Berkane,Preparatory,Computer Science,3.1,77.5,8.0,11.7,13.0,11.7,9.5,11.5
+1013,Meryem,Chraibi,24.0,Male,Oujda,Preparatory,Economics,4.2,72.1,6.0,13.7,14.5,16.9,10.3,13.8
+1014,Adam,Berrada,24.0,Female,Taza,Master,Mathematics,3.0,80.8,8.0,19.2,20.0,19.5,14.9,18.4
+1015,Yassine,Mansouri,24.0,Male,Casablanca,Bachelor,Computer Science,4.9,71.8,12.0,12.8,17.3,12.3,20.0,15.6
+1016,Hiba,Tazi,25.0,Male,Nador,Bachelor,Mathematics,0.8,88.9,4.0,13.6,13.0,15.5,13.9,14.0
+1017,Imane,El Amrani,22.0,Female,Driouch,Master,Physics,3.0,71.2,4.0,11.6,18.7,19.9,17.7,17.0
+1018,Nour,Bennani,19.0,Female,Al Hoceima,Bachelor,Biology,0.5,93.5,2.0,11.8,13.4,13.1,9.5,12.0
+1019,Omar,Idrissi,25.0,Male,Driouch,Master,Biology,1.3,70.8,11.0,12.2,11.2,19.6,7.7,12.7
+1020,Yassine,El Fassi,22.0,Female,123,Preparatory,Economics,5.5,78.2,8.0,13.0,15.2,20.0,19.7,17.0
+1021,Nour,Berrada,22.0,Female,Driouch,Master,Biology,4.8,77.5,7.0,20.0,13.5,20.0,13.2,16.7
+1175,Sara,Mansouri,24.0,Female,Driouch,Master,Physics,4.0,66.2,8.0,15.7,15.4,20.0,14.2,16.3
+1023,Hamza,Berrada,19.0,Female,Al Hoceima,Master,Physics,1.2,89.0,5.0,11.2,6.9,11.8,9.0,
+1024,Lina,Berrada,26.0,Female,Fes,Preparatory,Biology,0.5,82.5,8.0,10.0,12.0,13.0,12.5,11.9
+1025,Omar,Mansouri,25.0,Female,Nador,Bachelor,Mathematics,2.7,91.0,5.0,20.0,16.2,20.0,16.8,18.2
+1026,Yassine,Tazi,23.0,Female,Casablanca,Master,Biology,7.1,59.7,14.0,19.9,16.5,17.5,12.2,16.5
+1027,Amine,Tazi,21.0,Female,Casablanca,Bachelor,Biology,4.2,84.5,6.0,14.8,13.6,18.4,14.7,15.4
+1028,Aya,Bennani,25.0,Female,Fes,Master,Mathematics,2.7,100.0,3.0,14.1,16.9,15.6,14.0,15.2
+1029,Omar,El Fassi,22.0,Male,Al Hoceima,Bachelor,Economics,4.2,86.6,4.0,14.8,14.5,15.0,10.8,13.8
+1030,Hamza,Zerouali,21.0,Female,Rabat,Master,Economics,1.2,85.8,3.0,13.1,15.0,13.0,16.9,14.5
+1031,Nour,Mansouri,22.0,Female,Berkane,Master,Economics,3.1,91.6,7.0,10.7,11.1,10.2,7.2,9.8
+1032,Omar,Tazi,20.0,Male,Driouch,Bachelor,Mathematics,3.6,95.7,3.0,17.2,9.4,15.8,15.0,14.4
+1033,Meryem,Berrada,18.0,Female,Taza,Master,Biology,3.4,61.0,12.0,15.1,15.1,17.5,17.5,16.3
+1034,Mehdi,Idrissi,22.0,Female,Taza,Bachelor,Physics,4.7,64.8,10.0,17.0,15.6,13.0,19.9,16.4
+1035,Mehdi,Alaoui,25.0,Male,Fes,Bachelor,Computer Science,4.0,87.5,3.0,17.5,13.9,12.4,,14.6
+1036,Nour,Alaoui,18.0,Female,Rabat,Bachelor,Computer Science,4.5,76.4,7.0,19.3,17.5,15.4,19.8,18.0
+1037,Yassine,Naciri,25.0,Female,Nador,Bachelor,Economics,2.5,100.0,4.0,14.1,18.7,13.1,13.9,15.0
+1038,Amine,Amrani,25.0,Female,Fes,Preparatory,Physics,4.8,81.2,7.0,16.0,19.1,18.5,18.1,17.9
+1039,Imane,Zerouali,20.0,Female,Nador,Preparatory,Computer Science,5.9,61.8,7.0,14.6,16.0,20.0,14.2,16.2
+1040,Yassine,Chraibi,23.0,Male,Taza,Master,Physics,2.0,69.8,8.0,8.0,12.6,14.0,2.2,9.2
+1041,Imane,Zerouali,19.0,Male,Driouch,Master,Physics,2.2,52.0,17.0,13.0,14.1,14.8,13.4,13.8
+1042,Adam,Idrissi,24.0,Male,Oujda,Master,Computer Science,5.5,82.2,5.0,16.4,14.3,20.0,18.1,17.2
+1043,Anas,Berrada,24.0,Male,Al Hoceima,Preparatory,Mathematics,3.2,82.7,2.0,10.5,12.8,12.5,11.8,11.9
+1044,Adam,El Amrani,21.0,Male,Berkane,Master,Physics,5.6,79.9,10.0,17.6,14.5,16.3,13.3,15.4
+1045,Lina,El Amrani,18.0,Female,Nador,Bachelor,Economics,2.8,97.9,3.0,16.3,15.1,20.0,20.0,17.8
+1046,Salma,Mansouri,26.0,Male,Driouch,Master,Economics,5.7,99.4,1.0,19.1,20.0,20.0,18.2,19.3
+1047,Anas,Alaoui,22.0,Male,Rabat,Preparatory,Computer Science,3.7,83.0,5.0,12.1,12.3,13.4,13.0,12.7
+1048,Rayan,Zerouali,26.0,Male,Nador,Bachelor,Economics,3.9,59.4,13.0,8.5,9.6,14.1,12.1,11.1
+1049,Nour,Naciri,24.0,Male,Taza,Master,Biology,5.8,92.4,2.0,20.0,18.0,13.3,20.0,17.8
+1050,Yassine,Idrissi,25.0,Female,Driouch,Bachelor,Computer Science,3.0,91.7,5.0,20.0,17.1,19.4,18.2,18.7
+1051,Salma,Mansouri,24.0,Female,Casablanca,Bachelor,Biology,2.1,88.7,5.0,13.8,14.9,13.2,11.0,13.2
+1052,Hiba,Bennani,19.0,Male,Nador,Master,Computer Science,2.8,96.8,2.0,20.0,18.4,20.0,13.7,18.0
+1053,Sara,Tazi,21.0,Female,Nador,Bachelor,Economics,4.2,71.0,9.0,12.7,16.9,20.0,20.0,17.4
+1054,Rayan,Bennani,22.0,Male,Fes,Preparatory,Mathematics,1.2,100.0,1.0,14.3,15.4,11.6,15.7,14.2
+1055,Salma,Bennani,22.0,Male,Oujda,Master,Economics,4.5,140.0,10.0,13.1,8.7,16.4,13.6,13.0
+1056,Adam,Alaoui,18.0,Female,Rabat,Bachelor,Biology,2.7,94.0,1.0,14.9,14.5,15.2,20.0,16.2
+1057,Meryem,Naciri,22.0,Male,Berkane,Preparatory,Biology,5.2,64.8,7.0,16.2,8.8,13.5,16.5,13.8
+1058,Adam,Mansouri,19.0,Female,Fes,Master,Biology,0.5,73.8,9.0,10.6,15.1,13.6,9.2,12.1
+1059,Salma,Amrani,24.0,Female,Nador,Master,Biology,2.3,100.0,2.0,13.8,8.5,12.1,,11.5
+1060,Lina,Zerouali,24.0,Female,Rabat,Master,Mathematics,1.0,81.9,6.0,15.1,12.8,9.5,9.3,11.7
+1061,Imane,Zerouali,26.0,Male,Taza,Preparatory,Physics,2.3,95.1,3.0,15.8,16.3,17.5,13.9,15.9
+1062,Sara,Zerouali,24.0,Female,Nador,Bachelor,Economics,3.9,87.8,3.0,10.8,17.2,17.8,14.1,15.0
+1063,Sara,Alaoui,21.0,Male,Berkane,Bachelor,Computer Science,18.0,83.7,7.0,13.5,12.3,19.2,14.0,14.8
+1064,Hamza,Naciri,26.0,Male,Nador,Bachelor,Physics,3.1,100.0,1.0,16.0,14.4,14.4,10.2,13.8
+1065,Nadia,Mansouri,21.0,Female,Nador,Bachelor,Physics,3.3,82.2,4.0,13.1,18.0,13.7,18.1,15.7
+1066,Adam,Bennani,20.0,Female,Rabat,Master,Biology,3.8,63.6,9.0,12.4,20.0,19.8,20.0,18.0
+1067,Nour,Bennani,26.0,Female,Driouch,Bachelor,Computer Science,2.0,75.4,11.0,18.9,18.8,20.0,15.1,18.2
+1068,Youssef,Zerouali,21.0,Male,Casablanca,Master,,4.6,91.6,0.0,15.1,15.8,8.7,17.2,14.2
+1069,Aya,Amrani,18.0,Male,Berkane,Master,Computer Science,4.5,89.7,5.0,16.2,15.2,16.8,19.8,17.0
+1070,Nour,Berrada,22.0,Male,Rabat,Preparatory,Physics,4.1,66.2,6.0,15.5,15.2,13.8,13.9,14.6
+1071,Youssef,Alaoui,25.0,Female,Fes,Master,Physics,4.3,76.3,7.0,10.8,12.0,10.7,14.7,12.0
+1072,Rayan,Idrissi,19.0,Female,Fes,Preparatory,Physics,3.9,78.0,6.0,16.6,20.0,18.5,18.7,18.4
+1073,Aya,Alaoui,22.0,Female,Casablanca,Preparatory,Mathematics,6.6,80.6,2.0,15.0,12.2,14.6,16.3,14.5
+1074,Hiba,Mansouri,19.0,Female,Rabat,Bachelor,Mathematics,3.4,68.5,10.0,20.0,16.4,16.1,19.3,18.0
+1075,Meryem,Idrissi,24.0,Female,Rabat,Master,Physics,3.0,77.5,6.0,17.6,14.0,14.5,14.1,15.0
+1076,Hamza,Alaoui,22.0,Male,Rabat,Bachelor,Computer Science,2.4,76.3,3.0,13.7,13.6,15.1,12.1,13.6
+1077,Amine,Zerouali,20.0,Male,Taza,Preparatory,Economics,2.0,94.3,,16.0,16.4,15.1,19.8,16.8
+1078,Ilyas,Naciri,20.0,Male,Rabat,Master,Computer Science,1.6,94.7,5.0,16.9,13.2,14.6,13.4,14.5
+1079,Kawtar,Amrani,23.0,Female,Casablanca,Bachelor,Economics,2.2,83.3,8.0,8.0,7.2,,12.4,9.8
+1080,Nadia,Zerouali,24.0,Female,Rabat,Bachelor,Physics,3.4,80.3,7.0,18.5,20.0,17.7,35.0,18.6
+1081,Meryem,Alaoui,26.0,Female,Fes,Bachelor,Biology,4.0,86.7,4.0,14.4,20.0,12.8,14.3,15.4
+1082,Salma,Naciri,21.0,Female,Nador,Preparatory,Economics,3.6,75.2,10.0,12.2,12.7,13.3,8.8,11.8
+1083,Yassine,Naciri,19.0,Female,Driouch,Master,Physics,2.4,71.2,12.0,12.2,8.8,12.4,11.6,11.2
+1084,Yassine,Naciri,25.0,Male,Nador,Bachelor,Economics,4.9,73.7,10.0,20.0,18.0,20.0,18.7,19.2
+1085,Nadia,Berrada,23.0,Male,,Bachelor,Computer Science,4.6,77.4,5.0,20.0,20.0,20.0,16.3,19.1
+1086,Salma,Idrissi,,Male,Driouch,Bachelor,Computer Science,3.3,71.0,9.0,8.6,20.0,19.9,14.2,15.7
+1087,Yassine,Zerouali,18.0,Male,Taza,Master,Physics,2.5,86.9,5.0,11.1,7.1,9.1,11.6,9.7
+1088,Omar,Alaoui,20.0,Female,Taza,Bachelor,Biology,4.3,93.8,0.0,19.6,17.6,17.9,20.0,18.8
+1089,Adam,Chraibi,,Female,Al Hoceima,Bachelor,Biology,3.8,66.0,10.0,18.2,17.7,14.9,18.9,17.4
+1090,Hamza,Naciri,25.0,Female,Rabat,Preparatory,Mathematics,1.3,85.3,9.0,14.2,17.1,13.6,6.2,12.8
+1091,Imane,Naciri,21.0,Male,Driouch,Master,Mathematics,3.4,82.4,7.0,20.0,16.1,20.0,19.2,18.8
+1092,Salma,Chraibi,25.0,Male,Driouch,Master,Biology,3.9,89.1,7.0,17.7,12.2,20.0,15.1,16.2
+1093,Rayan,Naciri,25.0,,Rabat,Master,Physics,2.2,84.8,5.0,14.5,15.2,11.4,14.8,14.0
+1094,Nour,Amrani,,Female,Berkane,Master,Computer Science,3.8,67.6,9.0,15.7,16.5,12.8,13.0,14.5
+1095,Nadia,Naciri,26.0,Female,Casablanca,Master,Mathematics,1.3,69.9,9.0,7.4,6.2,7.1,5.8,6.6
+1096,Hiba,Bennani,20.0,Female,Casablanca,Bachelor,Biology,5.5,85.4,3.0,16.4,19.9,20.0,18.3,18.6
+1097,Sara,El Amrani,20.0,Male,Rabat,Bachelor,Biology,5.4,97.3,0.0,,17.2,15.2,-1.0,15.9
+1098,Aya,Berrada,24.0,Male,Berkane,Preparatory,Biology,3.1,58.4,14.0,13.9,12.5,12.0,19.4,14.4
+1099,Hiba,Idrissi,23.0,Male,Fes,Preparatory,Computer Science,4.0,89.1,6.0,14.2,15.3,14.2,12.2,14.0
+1100,Hamza,Idrissi,19.0,Female,Casablanca,Master,Biology,0.5,99.3,0.0,13.0,15.1,10.0,17.4,13.9
+1101,Hiba,El Amrani,25.0,Female,Nador,Bachelor,Computer Science,1.8,83.2,7.0,20.0,20.0,18.5,20.0,19.6
+1102,Mehdi,Mansouri,19.0,Female,Oujda,Bachelor,Biology,3.1,91.6,3.0,15.6,19.7,16.4,17.4,17.3
+1103,Adam,Bennani,25.0,Female,Taza,Bachelor,Biology,1.9,76.6,8.0,15.9,9.5,14.4,6.9,11.7
+1104,Hiba,Naciri,18.0,Male,Driouch,Preparatory,Mathematics,4.6,83.6,6.0,16.6,15.7,17.8,20.0,17.5
+1105,Hiba,Chraibi,25.0,Female,Rabat,Preparatory,Computer Science,6.5,65.5,12.0,20.0,20.0,20.0,20.0,20.0
+1106,Anas,Zerouali,25.0,Male,Driouch,Master,Economics,1.7,56.9,12.0,10.1,7.1,11.6,11.1,10.0
+1107,Amine,Alaoui,25.0,Female,Al Hoceima,Preparatory,Computer Science,2.2,96.3,5.0,18.4,17.0,16.1,11.5,15.8
+1108,Adam,Berrada,23.0,Male,Berkane,Bachelor,Physics,3.9,73.2,8.0,8.7,12.4,12.2,9.1,10.6
+1109,Rayan,Amrani,22.0,Female,Driouch,Master,Mathematics,5.9,79.5,7.0,15.3,13.4,17.3,20.0,16.5
+1110,Meryem,Tazi,24.0,Female,Nador,Bachelor,Physics,1.7,68.4,7.0,14.2,12.3,13.8,9.0,12.3
+1111,Meryem,El Fassi,20.0,Female,Berkane,Bachelor,Biology,3.9,68.1,13.0,20.0,19.2,20.0,20.0,19.8
+1112,Lina,Alaoui,25.0,Male,Berkane,Preparatory,Biology,6.2,82.9,6.0,20.0,20.0,20.0,20.0,20.0
+1113,Rayan,Naciri,23.0,Male,Rabat,Preparatory,Physics,1.0,76.2,8.0,12.2,14.1,16.6,11.6,13.6
+1114,Rayan,Berrada,22.0,Male,,Bachelor,Mathematics,1.6,89.5,0.0,13.9,13.4,11.3,11.8,12.6
+1115,Kawtar,Zerouali,22.0,Male,Oujda,Bachelor,Biology,2.9,90.4,2.0,20.0,20.0,20.0,17.5,19.4
+1116,Imane,Idrissi,23.0,Male,Berkane,Master,Physics,2.7,88.9,6.0,12.3,12.6,13.4,13.1,12.8
+1117,Rayan,El Amrani,18.0,Female,Fes,Bachelor,Computer Science,4.7,87.9,5.0,16.1,13.1,15.7,11.8,14.2
+1118,Amine,Chraibi,19.0,Male,Casablanca,Master,Biology,3.9,100.0,-5.0,14.4,12.3,9.8,10.1,11.6
+1119,Meryem,Tazi,20.0,Female,Al Hoceima,Master,Biology,0.8,72.2,10.0,19.9,14.2,19.0,18.1,17.8
+1120,Meryem,Tazi,19.0,Male,Nador,Bachelor,Mathematics,4.3,84.3,4.0,20.0,20.0,20.0,19.7,19.9
+1121,Hiba,Zerouali,21.0,Male,Casablanca,Bachelor,Computer Science,2.6,98.6,4.0,20.0,20.0,20.0,16.7,19.2
+1122,Kawtar,Idrissi,24.0,Male,Driouch,Bachelor,Computer Science,5.4,100.0,1.0,14.2,16.3,16.7,17.1,16.1
+1123,Adam,Idrissi,23.0,Female,Casablanca,Preparatory,Physics,2.6,67.9,9.0,18.8,18.5,18.7,17.4,18.4
+1124,Hiba,Chraibi,22.0,Male,Nador,Bachelor,Mathematics,2.5,81.3,8.0,13.7,13.7,16.5,12.2,14.0
+1125,Hiba,El Amrani,25.0,Male,Fes,Master,Economics,4.3,100.0,0.0,19.6,15.3,16.7,20.0,17.9
+1126,Hamza,Naciri,23.0,Female,Al Hoceima,Bachelor,Economics,4.6,91.1,1.0,9.6,11.6,12.7,11.7,11.4
+1127,Hamza,El Amrani,18.0,Female,Nador,Master,Computer Science,4.2,87.3,4.0,20.0,20.0,20.0,16.6,19.2
+1128,Rayan,El Amrani,24.0,Male,Casablanca,Bachelor,Biology,1.0,82.4,7.0,11.3,14.8,16.5,20.0,15.6
+1129,Nour,Alaoui,23.0,Male,Oujda,Bachelor,Computer Science,4.3,80.4,3.0,14.8,17.3,15.2,15.8,15.8
+1130,Amine,Idrissi,23.0,Male,Al Hoceima,Master,Computer Science,1.9,88.5,1.0,15.4,17.9,10.0,14.9,14.6
+1131,Youssef,El Fassi,23.0,Female,Rabat,Master,Economics,3.9,82.0,7.0,18.4,11.3,11.6,12.1,13.4
+1132,Hiba,Mansouri,22.0,Female,Al Hoceima,Bachelor,Economics,1.4,84.5,4.0,9.9,8.9,11.6,14.7,11.3
+1133,Omar,Amrani,18.0,Male,Al Hoceima,Bachelor,Biology,4.2,85.9,4.0,13.2,19.2,15.8,13.1,15.3
+1134,Youssef,Naciri,23.0,Female,Berkane,Preparatory,Physics,2.3,76.9,3.0,6.8,10.5,13.0,3.2,8.4
+1135,Mehdi,Berrada,25.0,Male,Driouch,Bachelor,Physics,,91.4,2.0,19.7,14.4,17.7,13.4,16.3
+1136,Yassine,Naciri,20.0,Male,Rabat,Bachelor,Economics,4.6,100.0,1.0,13.6,20.0,20.0,20.0,18.4
+1137,Kawtar,El Amrani,23.0,Male,Oujda,Bachelor,Economics,3.9,63.7,12.0,10.3,12.5,13.5,15.4,12.9
+1138,Omar,El Amrani,18.0,Female,Berkane,Bachelor,Economics,2.6,88.9,2.0,20.0,15.3,18.7,14.4,17.1
+1139,Omar,Idrissi,21.0,Male,Nador,Master,Mathematics,5.7,,10.0,18.3,18.2,16.2,20.0,18.2
+1140,Aya,El Fassi,21.0,Male,Casablanca,Master,Biology,2.8,91.9,2.0,12.8,20.0,16.0,17.9,16.7
+1141,Nour,El Amrani,26.0,Female,Berkane,Master,Other??,3.5,85.6,3.0,13.4,14.0,11.7,12.6,12.9
+1142,Lina,Amrani,19.0,Male,Driouch,Master,Mathematics,3.9,94.1,6.0,13.8,15.6,17.8,13.1,15.1
+1143,Lina,Berrada,20.0,Male,Taza,Bachelor,Mathematics,2.6,99.1,2.0,19.8,12.6,19.4,18.7,17.6
+1144,Salma,Idrissi,21.0,Female,Driouch,Master,Mathematics,4.2,87.3,3.0,20.0,14.5,15.1,13.3,15.7
+1145,Omar,Chraibi,26.0,Male,Casablanca,Bachelor,Mathematics,,98.6,1.0,20.0,20.0,20.0,20.0,20.0
+1146,Lina,Tazi,25.0,Female,,Bachelor,Physics,2.9,56.9,14.0,12.0,14.5,15.3,14.3,14.0
+1147,Ilyas,Idrissi,18.0,Male,Fes,Master,Economics,5.5,100.0,4.0,17.7,2.6,16.0,10.4,11.7
+1148,Imane,Zerouali,20.0,Male,Casablanca,Bachelor,Physics,1.9,89.5,2.0,15.1,18.9,16.4,16.2,16.6
+1149,Adam,Tazi,25.0,Female,Nador,Bachelor,Biology,0.5,97.9,1.0,11.2,19.6,13.0,12.8,14.2
+1150,Yassine,Bennani,18.0,Female,Al Hoceima,Bachelor,Physics,5.9,70.4,9.0,15.2,13.6,20.0,20.0,17.2
+1151,Youssef,Mansouri,25.0,Female,Oujda,Master,Physics,7.3,75.0,5.0,18.9,20.0,20.0,16.9,19.0
+1152,Aya,Mansouri,20.0,Male,Nador,Bachelor,Computer Science,2.9,86.8,4.0,10.5,4.4,12.4,11.5,9.7
+1153,Lina,El Amrani,200.0,Male,Nador,Master,Biology,0.6,84.8,5.0,8.3,14.0,8.8,9.7,10.2
+1154,Meryem,Amrani,20.0,Female,Berkane,Master,Computer Science,3.0,88.4,6.0,15.0,14.2,15.2,17.3,15.4
+1155,Youssef,Idrissi,21.0,Male,Casablanca,Master,Computer Science,3.1,98.0,4.0,8.7,4.6,12.0,11.5,9.2
+1156,Salma,Bennani,23.0,Female,Berkane,Bachelor,Biology,3.2,63.8,9.0,5.3,14.5,13.2,18.9,13.0
+1157,Rayan,El Amrani,19.0,Female,Casablanca,Preparatory,Physics,1.8,96.7,1.0,14.7,20.0,18.6,19.5,18.2
+1158,Amine,Mansouri,23.0,Male,Driouch,Bachelor,Computer Science,4.4,85.1,6.0,15.8,18.1,19.6,15.7,17.3
+1777,Imane,Bennani,21.0,Male,Taza,Bachelor,,3.4,88.0,7.0,15.2,18.4,17.4,16.0,16.8
+1160,Hiba,Tazi,25.0,Female,Taza,Master,Physics,1.3,67.3,10.0,11.1,6.1,9.4,6.2,8.2
+1161,Ilyas,Mansouri,26.0,Male,Berkane,Bachelor,Computer Science,4.5,91.0,3.0,19.8,15.8,20.0,20.0,18.9
+1162,Nadia,Amrani,23.0,Male,Berkane,Master,Economics,6.6,56.0,10.0,19.7,19.6,17.0,13.3,17.4
+1163,Yassine,Tazi,21.0,Female,Taza,Master,Economics,3.8,92.8,1.0,14.1,19.4,12.4,11.5,14.4
+1164,Imane,Amrani,21.0,Male,Casablanca,Master,Computer Science,16.0,67.1,12.0,12.9,16.4,12.4,14.5,14.0
+1165,Anas,Berrada,21.0,Female,Fes,Bachelor,Economics,3.3,85.6,4.0,8.8,4.9,11.7,14.8,10.0
+1166,Sara,Amrani,25.0,Female,Berkane,Master,Mathematics,45.0,83.6,8.0,20.0,15.7,19.2,13.2,17.0
+1167,Nadia,Berrada,20.0,Male,Rabat,Master,Economics,0.9,99.0,0.0,9.6,8.9,12.5,15.9,
+1168,Yassine,Alaoui,19.0,Female,Rabat,Preparatory,Mathematics,3.7,82.9,6.0,19.6,14.4,17.7,18.7,17.6
+1169,Aya,Mansouri,21.0,Male,Berkane,Bachelor,Mathematics,2.9,76.7,12.0,13.6,14.4,11.0,8.2,11.8
+1170,Nadia,Naciri,18.0,Male,Casablanca,Master,Physics,,78.9,4.0,20.0,20.0,20.0,12.8,18.2
+1171,Imane,Zerouali,18.0,Female,Casablanca,Master,Physics,3.2,100.0,0.0,18.7,11.9,15.9,11.3,14.4
+1172,Meryem,Zerouali,18.0,Male,Fes,Master,Mathematics,6.0,91.4,6.0,20.0,20.0,19.8,20.0,20.0
+1173,Nour,Bennani,24.0,Female,Berkane,Master,Biology,1.8,80.4,4.0,13.8,16.7,13.1,14.7,14.6
+1174,Hiba,Chraibi,24.0,Male,Driouch,Bachelor,Economics,4.4,82.2,5.0,18.3,16.3,19.8,20.0,18.6
+1175,Sara,Mansouri,24.0,Female,Driouch,Master,Physics,4.0,66.2,8.0,15.7,15.4,20.0,14.2,16.3
+1176,Meryem,Chraibi,22.0,Male,Oujda,Bachelor,Mathematics,2.2,89.7,4.0,11.0,7.3,13.0,9.6,10.2
+1177,Sara,Alaoui,24.0,Female,Berkane,Bachelor,Physics,3.8,63.9,8.0,20.0,19.0,20.0,18.7,19.4
+1178,Lina,Alaoui,19.0,Female,Oujda,Master,Computer Science,5.3,94.0,2.0,13.8,15.3,18.7,15.4,15.8
+1179,Hamza,Mansouri,26.0,Female,Oujda,Bachelor,Biology,3.0,86.5,5.0,12.3,15.2,11.1,15.4,13.5
+1180,Amine,Amrani,22.0,Female,Rabat,Bachelor,Computer Science,1.0,100.0,0.0,8.7,13.9,18.3,10.3,12.8
+1181,Lina,El Amrani,26.0,Female,Oujda,Bachelor,Economics,3.5,71.8,7.0,14.8,16.5,20.0,18.6,17.5
+1182,Hiba,Alaoui,19.0,Male,Taza,Master,Mathematics,2.1,83.8,4.0,13.6,11.4,6.5,10.2,10.4
+1183,Mehdi,Idrissi,22.0,Male,Driouch,Preparatory,Economics,3.0,100.0,0.0,14.4,17.0,16.7,13.3,15.3
+1184,Kawtar,Berrada,24.0,Male,Nador,Master,Mathematics,3.4,99.3,0.0,20.0,18.3,14.3,13.5,16.5
+1185,Adam,Zerouali,22.0,Female,Casablanca,Bachelor,Computer Science,0.9,76.6,7.0,9.4,6.9,7.3,10.6,8.6
+1186,Omar,Zerouali,22.0,Male,Al Hoceima,Preparatory,Biology,1.1,87.7,3.0,15.6,13.3,12.1,11.9,13.2
+1187,Aya,El Fassi,19.0,Female,Fes,Bachelor,Economics,4.2,85.0,4.0,15.0,12.4,15.7,10.8,13.5
+1188,Imane,Zerouali,21.0,Female,Rabat,Preparatory,Computer Science,2.7,88.4,4.0,14.1,7.6,10.0,12.5,11.0
+1189,Amine,El Amrani,20.0,Male,Berkane,Master,Computer Science,0.5,76.6,6.0,9.5,13.0,10.1,18.3,12.7
+1190,Lina,Zerouali,20.0,Male,Casablanca,Bachelor,Physics,4.7,83.9,,11.6,16.4,18.4,18.7,16.3
+1191,Imane,Tazi,24.0,Female,Casablanca,Master,Biology,3.9,65.8,12.0,15.2,17.5,18.3,20.0,17.8
+1192,Nadia,Tazi,23.0,Male,Driouch,Bachelor,Physics,2.4,86.6,3.0,16.9,15.6,13.4,18.8,16.2
+1193,Yassine,Alaoui,23.0,Male,Rabat,Master,Computer Science,1.5,90.4,4.0,7.9,6.6,4.4,5.6,6.1
+1194,Aya,El Amrani,21.0,Female,Al Hoceima,Bachelor,Economics,4.8,82.3,5.0,13.6,11.9,18.5,13.0,14.2
+1195,Nour,El Amrani,26.0,Female,Fes,Preparatory,,4.0,65.6,10.0,20.0,19.0,19.7,16.4,18.8
+1196,Rayan,Tazi,18.0,Male,Oujda,Master,Economics,7.1,96.9,5.0,18.3,12.4,17.8,16.6,16.3
+1197,Yassine,El Amrani,21.0,Female,Berkane,Preparatory,Mathematics,4.1,89.4,5.0,19.9,19.0,17.7,15.9,18.1
+1198,Omar,Bennani,19.0,Male,Oujda,Preparatory,Computer Science,4.1,76.3,3.0,11.3,14.3,15.8,12.3,13.4
+1199,Omar,Chraibi,21.0,Female,Berkane,Bachelor,Computer Science,3.2,81.6,7.0,12.2,17.4,19.9,12.5,15.5
+1200,Anas,Amrani,26.0,Female,Al Hoceima,Master,Economics,4.7,67.0,12.0,18.2,12.5,16.3,13.2,15.0
+1201,Sara,Alaoui,,Male,Oujda,Preparatory,Economics,4.4,72.7,7.0,17.6,20.0,14.5,19.0,17.8
+1202,Meryem,El Fassi,26.0,Female,Al Hoceima,Bachelor,Mathematics,5.4,78.5,8.0,16.1,16.5,15.1,17.3,16.2
+1203,Amine,Zerouali,22.0,Female,Berkane,Bachelor,Computer Science,2.7,99.7,0.0,12.1,11.0,13.4,7.6,99.0
+1204,Mehdi,Idrissi,24.0,Female,Taza,Bachelor,Economics,2.8,77.3,4.0,9.4,8.1,11.2,8.7,9.4
+1205,Kawtar,El Amrani,22.0,Male,Taza,Bachelor,Computer Science,2.8,92.7,3.0,13.6,10.2,12.1,10.6,11.6
+1206,Youssef,Alaoui,20.0,Male,Oujda,Preparatory,Computer Science,4.7,78.5,3.0,9.8,17.6,15.8,13.8,14.2
+1207,Youssef,Zerouali,24.0,Male,Oujda,Master,Physics,5.7,88.0,4.0,15.5,20.0,17.5,20.0,18.2
+1208,Kawtar,Idrissi,26.0,Female,Berkane,Master,Economics,2.8,83.3,8.0,20.0,20.0,20.0,20.0,20.0
+1209,Omar,Bennani,20.0,Male,Nador,Preparatory,Biology,2.9,95.5,0.0,17.2,16.0,20.0,16.2,17.4
+1210,Kawtar,Amrani,25.0,Female,Rabat,Bachelor,Economics,4.0,78.6,4.0,20.0,20.0,17.8,18.3,19.0
+1211,Lina,Naciri,20.0,Female,Taza,Master,Biology,3.1,66.1,7.0,14.3,12.6,15.5,12.1,13.6
+1212,Mehdi,Mansouri,24.0,Female,Casablanca,Bachelor,Economics,4.9,68.4,9.0,11.4,10.0,8.6,7.1,9.3
+1213,Imane,Bennani,25.0,Male,Casablanca,Bachelor,Biology,0.5,78.6,6.0,5.6,11.8,9.8,,9.2
+1214,Rayan,Alaoui,22.0,Female,Driouch,Bachelor,Computer Science,2.3,70.0,11.0,16.3,18.6,16.2,19.2,17.6
+1215,Imane,El Amrani,24.0,Male,Casablanca,Bachelor,Computer Science,2.3,89.9,5.0,12.6,18.3,9.9,14.7,13.9
+1216,Imane,Bennani,20.0,Female,Nador,Bachelor,Economics,0.5,79.4,7.0,11.0,10.0,9.3,7.3,9.4
+1217,Salma,El Fassi,18.0,Female,Driouch,Master,Biology,2.1,100.0,1.0,13.4,12.5,13.3,17.4,14.2
+1218,Imane,Idrissi,18.0,Male,Fes,Bachelor,Economics,2.1,64.1,11.0,12.2,7.7,9.6,8.0,9.4
+1219,Nour,Naciri,22.0,Male,Taza,Bachelor,Mathematics,3.2,87.4,2.0,11.5,6.0,14.6,13.6,11.4
+1220,Nour,Bennani,26.0,Female,Rabat,Master,Physics,5.2,71.5,10.0,18.6,15.7,15.5,14.9,16.2
+1221,Imane,Mansouri,19.0,Female,Casablanca,Bachelor,Computer Science,3.1,79.1,4.0,10.7,15.4,16.9,11.2,13.6
+1222,Anas,Zerouali,22.0,Female,Driouch,Preparatory,Mathematics,2.0,86.7,6.0,6.8,13.1,8.9,3.6,8.1
+1223,Mehdi,Bennani,24.0,Male,Berkane,Preparatory,Economics,3.4,57.1,14.0,12.3,11.7,16.3,10.7,12.8
+1224,Yassine,Chraibi,19.0,Female,Fes,Master,Computer Science,5.1,87.8,4.0,20.0,15.8,17.1,19.1,18.0
+1225,Aya,El Fassi,24.0,Female,Casablanca,Master,Physics,2.0,100.0,1.0,14.8,14.0,14.1,12.0,13.7
+1226,Amine,Bennani,20.0,Female,Al Hoceima,Master,Mathematics,2.1,79.6,7.0,13.8,15.7,12.3,18.3,15.0
+1227,Lina,Berrada,25.0,Female,Casablanca,Master,Physics,4.3,88.1,0.0,17.1,19.3,18.0,14.3,17.2
+1228,Lina,Naciri,23.0,,Berkane,Preparatory,Economics,3.2,97.3,2.0,13.0,15.5,17.7,13.2,14.8
+1229,Nadia,Amrani,22.0,Male,Oujda,Preparatory,Biology,4.5,83.0,5.0,17.0,13.2,20.0,12.7,15.7
+1230,Aya,Idrissi,19.0,Male,Fes,Bachelor,Physics,3.5,78.0,6.0,17.3,18.8,19.9,14.4,17.6
+1231,Rayan,Bennani,22.0,Female,Driouch,Master,Biology,4.6,57.7,13.0,15.8,7.8,17.0,20.0,15.2
+1232,Yassine,El Amrani,25.0,Male,Fes,Preparatory,Economics,1.9,92.7,3.0,15.9,14.3,14.4,17.9,15.6
+1233,Nadia,Amrani,18.0,Female,Al Hoceima,Bachelor,Biology,3.5,83.6,3.0,13.2,20.0,14.3,13.1,15.2
+1234,Omar,El Fassi,24.0,Male,Taza,Master,Economics,3.2,72.8,8.0,10.6,7.6,10.5,,9.6
+1235,Salma,Tazi,22.0,Female,Driouch,Master,Physics,1.7,86.5,5.0,14.7,9.9,8.7,6.9,10.0
+1236,Hiba,Alaoui,24.0,Female,Casablanca,Master,Economics,1.2,78.0,7.0,16.3,14.1,13.9,18.3,15.6
+1237,Omar,Naciri,23.0,Female,Driouch,Bachelor,Mathematics,4.5,78.7,7.0,16.5,16.0,18.8,20.0,17.8
+1238,Hamza,Tazi,21.0,Male,Fes,Bachelor,Economics,3.0,92.3,5.0,16.9,19.3,12.4,15.8,16.1
+1239,Hiba,El Fassi,20.0,Male,Oujda,Bachelor,Economics,-2.0,68.9,7.0,13.8,14.8,14.1,8.9,12.9
+1240,Adam,Amrani,23.0,Male,Taza,Master,Economics,3.4,97.6,2.0,8.9,16.2,20.0,11.6,14.2
+1241,Adam,El Fassi,19.0,Female,Driouch,Preparatory,Computer Science,5.2,68.2,12.0,16.3,20.0,20.0,19.1,18.8
+1242,Hiba,Zerouali,23.0,Female,Oujda,Preparatory,Physics,0.5,77.0,3.0,13.6,13.8,13.1,15.5,14.0
+1243,Aya,El Fassi,18.0,Female,Oujda,Bachelor,Economics,1.3,100.0,1.0,14.8,20.0,13.1,9.1,14.2
+1244,Ilyas,Idrissi,23.0,Female,Rabat,Bachelor,Computer Science,2.1,98.5,0.0,14.4,14.2,15.7,12.7,14.2
+1245,Ilyas,Zerouali,23.0,Female,Oujda,Master,Economics,5.7,86.2,4.0,20.0,20.0,17.1,20.0,19.3
+1246,Kawtar,Chraibi,18.0,Male,Oujda,Master,Biology,3.9,73.7,6.0,15.0,10.7,19.3,15.1,15.0
+1247,Nadia,Naciri,24.0,Male,,Master,Physics,4.7,78.6,6.0,15.5,16.6,18.5,20.0,17.6
+1248,Youssef,El Amrani,21.0,Female,Nador,Bachelor,Biology,1.8,85.9,8.0,14.7,17.3,19.1,16.0,16.8
+1249,Salma,Mansouri,25.0,Female,Driouch,Bachelor,Biology,1.8,85.5,2.0,13.0,9.8,10.4,10.3,10.9
+1250,Nadia,El Fassi,18.0,Female,Taza,Master,Physics,4.2,83.9,3.0,13.6,7.5,17.0,13.0,12.8
+1251,Mehdi,Bennani,19.0,Male,Fes,Master,Biology,3.6,84.6,2.0,16.5,17.4,17.8,16.9,17.2
+1252,Imane,Berrada,22.0,Male,Fes,Bachelor,Biology,4.3,82.4,9.0,20.0,20.0,20.0,20.0,20.0
+1253,Adam,Amrani,19.0,Male,Taza,Preparatory,Computer Science,3.2,67.7,8.0,7.4,13.1,10.5,9.9,10.2
+1254,Nadia,El Fassi,20.0,Female,Al Hoceima,Master,Biology,3.9,78.8,6.0,14.6,14.6,17.8,20.0,16.8
+1255,Imane,Naciri,23.0,Female,Berkane,Preparatory,Computer Science,3.7,96.0,1.0,14.7,9.1,17.1,11.6,13.1
+1256,Ilyas,El Amrani,19.0,Male,Rabat,Master,Physics,,68.6,7.0,12.6,16.0,19.7,18.0,16.6
+1257,Salma,El Amrani,24.0,Female,Nador,Master,Biology,4.7,82.7,5.0,20.0,20.0,20.0,19.5,19.9
+1258,Mehdi,Zerouali,18.0,Female,Casablanca,Preparatory,Economics,1.1,75.2,12.0,11.9,4.5,9.2,9.8,8.8
+1259,Hamza,Tazi,19.0,Female,Driouch,Preparatory,Mathematics,0.5,86.3,7.0,10.1,13.6,8.6,12.0,11.1
+1260,Kawtar,Amrani,23.0,Female,Driouch,Preparatory,Economics,5.0,80.3,4.0,11.7,14.7,9.9,10.5,11.7
+1261,Hamza,Naciri,25.0,Male,Oujda,Preparatory,Mathematics,5.3,100.0,2.0,15.7,19.4,20.0,17.8,18.2
+1262,Hiba,Idrissi,19.0,Female,Taza,Master,Mathematics,2.0,91.1,2.0,8.6,10.6,7.7,2.3,7.3
+1263,Omar,Zerouali,20.0,Male,Driouch,Bachelor,Biology,0.7,69.3,5.0,12.6,14.7,17.1,14.2,14.6
+1264,Hiba,Naciri,26.0,Female,Al Hoceima,Bachelor,Computer Science,3.6,93.1,5.0,20.0,75.0,20.0,15.6,18.9
+1187,Aya,El Fassi,19.0,Female,Fes,Bachelor,Economics,4.2,85.0,4.0,15.0,12.4,15.7,10.8,13.5
+1266,Kawtar,Bennani,23.0,Male,Driouch,Bachelor,Physics,6.2,78.1,9.0,15.5,8.1,13.7,16.3,13.4
+1267,Sara,Bennani,22.0,Male,Al Hoceima,Master,Computer Science,4.3,88.8,3.0,15.8,14.4,20.0,20.0,17.6
+1268,Salma,Mansouri,21.0,Male,Casablanca,Preparatory,Economics,2.9,79.1,6.0,9.5,9.9,12.9,8.0,10.1
+1269,Sara,Bennani,23.0,Male,Rabat,Preparatory,Computer Science,2.2,95.7,4.0,13.3,17.3,17.6,14.0,15.6
+1270,Amine,Berrada,23.0,Male,Taza,Preparatory,Mathematics,3.5,75.7,8.0,16.2,15.2,16.5,11.8,14.9
+1271,Hiba,Tazi,20.0,Male,Casablanca,Master,Mathematics,3.1,77.6,6.0,13.2,13.6,13.1,13.2,13.3
+1272,Anas,Bennani,18.0,Male,Berkane,Master,Economics,2.0,,3.0,13.7,15.8,11.4,6.0,11.7
+1273,Hiba,Berrada,19.0,Male,Casablanca,Preparatory,Mathematics,6.6,78.2,7.0,17.3,20.0,20.0,20.0,19.3
+1274,Rayan,Mansouri,26.0,Female,Fes,Bachelor,Economics,6.2,98.2,4.0,20.0,15.9,19.2,19.5,18.6
+1275,Nadia,Zerouali,21.0,Female,Driouch,Bachelor,Computer Science,5.2,92.5,0.0,14.7,17.0,18.2,,16.3
+1276,Kawtar,Tazi,22.0,Female,Oujda,Preparatory,Economics,2.1,100.0,2.0,14.0,11.0,13.3,15.2,13.4
+1277,Imane,Mansouri,22.0,Female,Taza,Master,Economics,4.8,100.0,2.0,16.1,,11.8,14.7,14.0
+1278,Kawtar,El Fassi,25.0,Female,Nador,Master,Mathematics,4.5,72.6,9.0,14.5,18.0,20.0,15.3,17.0
+1279,Adam,Tazi,18.0,Male,Rabat,Bachelor,Biology,4.2,85.8,6.0,9.7,0.9,15.6,4.9,7.8
+1280,Rayan,El Fassi,18.0,Male,Berkane,Master,Physics,5.4,70.9,7.0,16.1,20.0,18.6,16.1,17.7
+1281,Hamza,Zerouali,20.0,Female,Driouch,Preparatory,Economics,4.5,,4.0,20.0,19.9,18.0,15.1,18.2
+1282,Nadia,Alaoui,22.0,Female,Oujda,Master,Computer Science,4.6,77.4,6.0,17.8,15.3,17.2,15.2,16.4
+1283,Hamza,El Fassi,24.0,Male,Taza,Bachelor,Biology,4.5,72.3,10.0,20.0,20.0,20.0,19.1,19.8
+1675,Youssef,Zerouali,23.0,Male,Berkane,Master,Economics,3.7,92.2,1.0,12.0,20.0,17.0,10.9,15.0
+1285,Rayan,Amrani,21.0,Male,,Preparatory,Economics,0.8,83.3,4.0,15.9,15.4,14.3,14.9,15.1
+1286,Nadia,Chraibi,26.0,Male,Casablanca,Preparatory,Computer Science,3.6,70.4,5.0,14.8,15.8,20.0,19.0,17.4
+1287,Adam,Alaoui,19.0,Female,Rabat,Bachelor,Computer Science,2.7,95.1,6.0,18.6,20.0,16.6,11.3,16.6
+1288,Sara,Chraibi,23.0,Male,Driouch,Master,Computer Science,1.6,74.0,9.0,11.2,14.6,20.0,15.7,15.4
+1289,Meryem,Tazi,22.0,Female,Nador,Bachelor,Biology,6.0,100.0,3.0,20.0,20.0,18.5,20.0,19.6
+1290,Imane,Alaoui,22.0,Female,Casablanca,Master,Mathematics,6.1,79.6,8.0,17.5,20.0,19.0,20.0,19.1
+1291,Hamza,Zerouali,25.0,Male,Rabat,Bachelor,Biology,5.5,85.9,6.0,7.4,15.7,19.7,12.2,13.8
+1292,Sara,Idrissi,20.0,Male,Fes,Master,Physics,3.9,69.5,8.0,15.3,16.0,17.1,15.4,16.0
+1293,Imane,Alaoui,26.0,Male,Fes,Master,Computer Science,5.5,100.0,1.0,20.0,20.0,20.0,20.0,20.0
+1294,Imane,Chraibi,20.0,Male,Nador,Bachelor,Physics,3.5,98.4,1.0,18.3,20.0,16.9,18.6,18.4
+1295,Youssef,Idrissi,22.0,Female,Taza,Bachelor,Physics,3.8,88.6,9.0,14.9,14.1,16.5,9.6,13.8
+1296,Salma,Chraibi,22.0,Male,Oujda,Bachelor,Mathematics,1.9,68.8,10.0,7.8,10.3,8.9,18.1,11.3
+1297,Mehdi,Bennani,25.0,Female,Fes,Bachelor,Economics,4.1,87.5,3.0,14.1,17.9,17.9,13.9,16.0
+1298,Sara,Naciri,21.0,Female,Al Hoceima,Master,Biology,3.6,71.5,9.0,14.3,18.4,12.4,14.3,14.8
+1299,Imane,Tazi,20.0,Male,Taza,Bachelor,Biology,1.5,100.0,0.0,8.2,6.3,12.6,9.2,9.1
+1300,Anas,Tazi,18.0,Female,Fes,Bachelor,Physics,3.4,94.7,5.0,15.7,15.7,20.0,17.4,17.2
+1301,Aya,Naciri,21.0,Female,Rabat,Preparatory,Biology,3.4,86.1,3.0,13.0,5.3,10.7,9.3,9.6
+1302,Rayan,El Fassi,25.0,Female,Al Hoceima,Bachelor,Biology,6.2,55.8,13.0,12.5,11.1,12.6,14.0,12.6
+1303,Ilyas,Alaoui,18.0,Female,Nador,Preparatory,Computer Science,4.8,73.2,10.0,20.0,18.5,20.0,19.3,19.4
+1304,Lina,El Fassi,26.0,Male,Berkane,Master,Economics,3.5,93.3,3.0,20.0,20.0,20.0,17.1,19.3
+1305,Imane,Chraibi,22.0,Male,Berkane,Master,Economics,3.9,99.6,1.0,9.1,18.3,11.1,19.8,14.6
+1306,Meryem,Berrada,19.0,Male,Rabat,Master,Computer Science,3.6,98.3,1.0,11.7,16.6,11.6,14.3,13.6
+1307,Adam,El Amrani,20.0,Female,Taza,Bachelor,Economics,3.2,65.9,9.0,14.1,11.3,13.3,16.0,13.7
+1308,Lina,Alaoui,22.0,Male,Rabat,Preparatory,Biology,1.9,88.6,3.0,20.0,16.2,15.7,17.3,17.3
+1309,Salma,Amrani,20.0,Male,Taza,Preparatory,Mathematics,3.3,97.2,1.0,15.6,18.2,13.4,13.0,15.0
+1310,Yassine,Alaoui,18.0,Female,Al Hoceima,Bachelor,Biology,2.4,65.1,13.0,7.3,15.0,14.2,10.1,11.6
+1311,Salma,Chraibi,23.0,Male,Rabat,Master,Biology,1.6,84.9,5.0,,17.2,17.1,12.2,14.0
+1312,Yassine,Amrani,24.0,Female,Nador,Master,Economics,4.3,88.3,2.0,17.1,14.0,17.0,14.8,15.7
+1313,Kawtar,Idrissi,19.0,Male,Al Hoceima,Preparatory,Economics,4.1,81.4,5.0,17.6,20.0,16.9,16.5,17.8
+1314,Imane,El Amrani,20.0,Male,Al Hoceima,Preparatory,Physics,0.8,62.8,13.0,9.5,3.7,7.6,10.4,7.8
+1315,Mehdi,Mansouri,20.0,Male,Nador,Bachelor,Physics,3.3,81.1,7.0,12.1,15.5,19.7,10.5,14.4
+1316,Hiba,Chraibi,23.0,Female,Driouch,Preparatory,Physics,5.0,81.1,7.0,13.1,19.1,12.2,10.4,13.7
+1317,Adam,Alaoui,24.0,Male,Al Hoceima,Preparatory,Physics,5.1,83.2,5.0,16.3,14.8,15.9,11.3,14.6
+1318,Imane,El Fassi,24.0,Male,Casablanca,Master,Physics,5.0,78.2,8.0,18.0,16.8,16.2,20.0,17.8
+1319,Meryem,Alaoui,26.0,Male,Taza,Bachelor,Biology,3.6,79.7,5.0,13.9,16.2,19.4,12.2,15.4
+1320,Youssef,Idrissi,24.0,Male,Taza,Preparatory,Economics,2.2,84.5,4.0,12.7,11.2,12.3,14.5,12.7
+1321,Omar,Berrada,20.0,Female,Nador,Master,Mathematics,1.9,90.3,5.0,12.7,7.2,14.7,14.4,
+1322,Imane,Amrani,18.0,Female,Fes,Bachelor,Physics,4.0,81.3,7.0,15.0,17.1,15.5,14.6,15.6
+1323,Hiba,Zerouali,23.0,Female,Fes,Preparatory,Mathematics,4.1,80.1,4.0,19.0,19.9,18.8,12.2,17.5
+1324,Hiba,Mansouri,26.0,Female,Driouch,Master,Computer Science,5.4,86.1,,19.2,19.4,20.0,16.0,18.6
+1325,Lina,Mansouri,26.0,Female,Berkane,Preparatory,Mathematics,5.1,61.9,11.0,5.5,7.7,8.5,11.6,8.3
+1326,Nadia,Alaoui,20.0,Female,Casablanca,Master,Computer Science,3.3,90.7,7.0,17.8,10.0,16.3,8.8,13.2
+1327,Aya,Alaoui,20.0,Male,Taza,Bachelor,Biology,1.6,85.0,1.0,11.8,12.8,12.2,14.5,12.8
+1328,Salma,Naciri,18.0,Female,Berkane,Preparatory,Computer Science,3.0,85.5,5.0,12.9,12.6,17.0,14.7,14.3
+1329,Lina,Tazi,19.0,Female,Driouch,Master,Mathematics,3.8,96.5,0.0,17.1,14.2,17.1,18.4,16.7
+1747,Ilyas,Chraibi,22.0,Male,Taza,Preparatory,Computer Science,2.6,92.0,3.0,19.2,20.0,20.0,15.5,18.7
+1331,Aya,Mansouri,22.0,Male,Berkane,Bachelor,Mathematics,2.6,61.3,10.0,11.2,13.6,11.8,9.2,11.4
+1332,Yassine,Idrissi,21.0,Female,Fes,Bachelor,Mathematics,3.9,88.3,3.0,14.3,16.1,15.3,11.3,14.2
+1333,Rayan,Mansouri,20.0,Male,Casablanca,Master,Economics,2.7,84.9,4.0,13.4,16.2,11.7,15.8,14.3
+1334,Imane,Mansouri,25.0,Female,Rabat,Bachelor,Biology,2.6,87.0,4.0,17.8,19.7,18.8,15.4,
+1335,Salma,El Amrani,22.0,Female,Berkane,Preparatory,Computer Science,4.0,79.5,5.0,7.6,12.3,14.4,4.7,9.8
+1336,Hamza,Mansouri,25.0,Female,Taza,Preparatory,Mathematics,2.9,93.0,0.0,19.3,15.5,14.1,16.7,16.4
+1337,Anas,El Amrani,26.0,Male,Taza,Master,Physics,3.9,96.2,4.0,16.3,15.9,17.4,13.4,15.8
+1338,Lina,Berrada,20.0,Female,Rabat,Bachelor,Mathematics,3.9,90.8,5.0,20.0,20.0,20.0,20.0,20.0
+1339,Aya,Naciri,19.0,Male,Rabat,Master,Economics,1.8,81.9,120.0,8.6,13.1,11.4,16.6,12.4
+1340,Kawtar,Zerouali,26.0,Male,Taza,Bachelor,Mathematics,2.8,59.7,8.0,14.7,14.7,16.4,15.9,15.4
+1341,Adam,Alaoui,23.0,Female,Berkane,Preparatory,Physics,5.7,94.2,3.0,20.0,17.8,20.0,20.0,19.4
+1342,Nadia,Chraibi,20.0,Male,Fes,Master,Physics,1.8,99.7,80.0,17.2,14.0,20.0,14.1,16.3
+1343,Nadia,El Fassi,23.0,Female,Oujda,Preparatory,Mathematics,0.5,92.7,1.0,9.7,10.6,14.5,16.3,12.8
+1344,Aya,Chraibi,22.0,Male,Rabat,Bachelor,Economics,0.7,74.4,7.0,12.2,4.6,11.8,6.9,8.9
+1345,Mehdi,Naciri,26.0,Female,Al Hoceima,Bachelor,Economics,3.5,93.1,2.0,13.2,16.4,18.5,14.8,15.7
+1346,Omar,Alaoui,20.0,Male,Rabat,Preparatory,Physics,3.5,95.3,6.0,16.9,20.0,14.1,20.0,17.8
+1347,Imane,Mansouri,26.0,Female,Driouch,Master,Physics,3.3,100.0,5.0,15.7,20.0,10.9,15.7,15.6
+1348,Omar,Berrada,26.0,Female,Casablanca,Preparatory,Biology,5.3,74.5,4.0,20.0,16.5,17.5,20.0,18.5
+1349,Hiba,Bennani,19.0,Male,Taza,Preparatory,Biology,0.5,82.3,10.0,3.5,6.6,5.7,6.8,5.6
+1350,Salma,Tazi,19.0,Male,Taza,Master,Biology,4.1,94.0,1.0,10.4,10.3,13.9,20.0,13.6
+1351,Nadia,Alaoui,22.0,Female,Casablanca,Master,Computer Science,5.8,85.7,7.0,19.2,20.0,20.0,20.0,19.8
+1352,Kawtar,Chraibi,18.0,Female,Oujda,Master,,1.8,71.6,10.0,9.3,12.6,15.0,12.9,12.4
+1353,Amine,El Fassi,20.0,Female,Casablanca,Preparatory,Biology,2.9,90.0,2.0,10.5,10.1,10.6,14.3,11.4
+1354,Imane,El Fassi,21.0,Male,Rabat,Preparatory,Biology,2.4,91.9,4.0,14.1,17.6,19.9,20.0,17.9
+1355,Adam,Alaoui,26.0,Male,Taza,Bachelor,Economics,2.2,86.1,4.0,12.6,8.5,15.2,10.6,11.7
+1356,Sara,Naciri,26.0,Female,Nador,Master,Mathematics,3.0,87.6,5.0,11.3,19.1,17.9,12.1,15.1
+1357,Hamza,Alaoui,19.0,Male,Rabat,Bachelor,Economics,5.6,81.9,6.0,14.8,15.0,16.9,20.0,16.7
+1358,Nour,Berrada,26.0,Female,Oujda,Master,Physics,6.3,100.0,3.0,20.0,18.4,20.0,19.4,19.4
+1359,Salma,Idrissi,18.0,Male,Al Hoceima,Preparatory,Biology,3.0,74.2,8.0,14.6,9.3,14.2,12.9,12.7
+1360,Sara,Mansouri,24.0,Female,Casablanca,Preparatory,Mathematics,6.4,78.0,6.0,15.1,12.9,19.7,14.7,15.6
+1361,Youssef,Idrissi,25.0,Female,Driouch,Bachelor,Economics,3.6,85.1,7.0,12.6,14.2,14.0,7.4,12.0
+1362,Amine,Naciri,26.0,Male,Driouch,Bachelor,Economics,6.1,150.0,3.0,15.9,19.7,20.0,19.1,18.7
+1363,Nour,Zerouali,20.0,Female,Nador,Bachelor,Biology,3.4,67.0,,16.6,20.0,20.0,17.0,18.4
+1793,Kawtar,El Fassi,24.0,Female,Rabat,Preparatory,Computer Science,4.1,95.9,1.0,20.0,20.0,20.0,20.0,20.0
+1365,Nour,Alaoui,19.0,Female,Nador,Bachelor,Biology,4.0,60.5,9.0,10.4,10.4,10.5,11.4,10.7
+1366,Anas,Naciri,22.0,Male,Al Hoceima,Preparatory,Mathematics,8.3,85.4,4.0,20.0,20.0,20.0,20.0,20.0
+1367,Hiba,El Amrani,22.0,Male,Fes,Bachelor,Biology,4.8,71.6,7.0,20.0,20.0,18.3,20.0,19.6
+1368,Hamza,Amrani,20.0,Female,Berkane,Bachelor,Computer Science,2.4,80.4,7.0,14.2,17.8,9.5,11.3,13.2
+1369,Lina,Zerouali,18.0,Male,Casablanca,Master,Mathematics,5.0,92.9,,15.2,15.0,19.0,17.1,16.6
+1370,Kawtar,Bennani,24.0,Male,Nador,Bachelor,Economics,3.0,77.3,6.0,15.1,18.9,19.6,17.9,17.9
+1371,Aya,Bennani,21.0,Female,Taza,Bachelor,Physics,2.8,87.8,7.0,11.9,15.6,17.7,16.4,15.4
+1372,Adam,Mansouri,23.0,Male,Oujda,Preparatory,Economics,4.9,81.4,8.0,18.1,14.9,13.8,19.8,16.6
+1373,Adam,Bennani,21.0,Female,Nador,Bachelor,Physics,3.5,93.1,3.0,10.2,10.2,12.3,9.2,10.5
+1374,Hiba,Zerouali,21.0,Female,Berkane,Bachelor,Computer Science,3.9,90.7,2.0,15.6,13.7,16.0,15.0,15.1
+1375,Salma,El Fassi,25.0,Male,Berkane,Master,Economics,3.5,76.7,10.0,12.6,8.8,10.4,7.2,9.8
+1376,Adam,El Fassi,18.0,Female,Rabat,Bachelor,Physics,4.0,83.0,5.0,8.9,14.9,10.9,13.1,12.0
+1377,Youssef,Amrani,24.0,Female,Al Hoceima,Bachelor,Physics,4.1,97.5,2.0,14.9,16.5,20.0,16.6,17.0
+1378,Mehdi,El Amrani,24.0,Female,Rabat,Bachelor,Mathematics,0.6,89.7,3.0,9.3,14.1,16.8,9.9,12.5
+1379,Nadia,El Fassi,21.0,Female,,Bachelor,Biology,4.5,68.2,7.0,16.2,20.0,18.7,20.0,18.7
+1380,Kawtar,Zerouali,20.0,Male,Fes,Preparatory,Economics,2.0,92.9,0.0,6.3,13.9,11.1,6.8,9.5
+1381,Adam,Alaoui,18.0,Male,Driouch,Bachelor,Computer Science,30.0,72.0,9.0,15.4,17.5,11.6,10.5,13.8
+1382,Meryem,El Amrani,26.0,Male,Berkane,Bachelor,Computer Science,3.4,100.0,0.0,14.1,9.3,16.9,9.2,12.4
+1383,Anas,Bennani,26.0,Male,Al Hoceima,Bachelor,Computer Science,3.6,97.3,8.0,20.0,20.0,20.0,19.3,19.8
+1384,Lina,Idrissi,20.0,Female,Taza,Preparatory,Computer Science,2.5,88.5,2.0,7.1,7.5,9.4,5.4,7.4
+1385,Mehdi,Bennani,18.0,Female,Fes,Bachelor,Economics,4.7,86.9,2.0,13.9,8.8,15.7,13.6,13.0
+1386,Nour,El Amrani,19.0,Female,Nador,Preparatory,Economics,1.5,82.5,6.0,11.5,12.9,13.2,13.2,12.7
+1387,Yassine,Amrani,18.0,Male,Taza,Bachelor,Physics,2.9,93.1,6.0,18.6,20.0,20.0,17.0,18.9
+1388,Rayan,Tazi,25.0,Female,Rabat,Preparatory,Physics,2.6,80.6,6.0,,16.1,12.1,17.6,16.5
+1389,Aya,Idrissi,26.0,Male,Taza,Bachelor,Biology,3.4,87.8,5.0,17.0,20.0,20.0,16.6,18.4
+1390,Ilyas,Tazi,19.0,Female,Fes,Bachelor,Biology,3.9,95.5,0.0,13.3,16.8,16.8,19.6,16.6
+1391,Youssef,Zerouali,24.0,Male,Casablanca,Master,Physics,2.0,78.3,5.0,10.6,17.5,13.7,9.5,12.8
+1392,Anas,Tazi,19.0,Male,Nador,Bachelor,Physics,4.6,77.6,4.0,11.5,15.4,15.2,14.8,14.2
+1393,Yassine,Tazi,21.0,Female,Al Hoceima,Master,Physics,3.6,70.7,5.0,8.3,11.4,11.8,9.5,10.2
+1394,Adam,Zerouali,23.0,Female,Casablanca,Master,Biology,0.7,72.2,8.0,4.9,3.7,5.4,7.5,5.4
+1395,Yassine,Alaoui,24.0,Female,Driouch,Master,Economics,0.6,63.1,6.0,10.6,15.0,14.3,14.0,13.5
+1396,Nour,Tazi,25.0,Female,Rabat,Bachelor,Mathematics,3.5,93.8,0.0,14.8,10.9,11.1,11.1,12.0
+1397,Hiba,Mansouri,18.0,Male,Nador,Master,Biology,3.2,100.0,0.0,17.8,14.5,16.0,18.1,16.6
+1398,Lina,El Fassi,19.0,Male,Berkane,Bachelor,Mathematics,3.3,100.0,0.0,13.3,15.8,12.8,9.4,12.8
+1399,Rayan,Amrani,20.0,Female,Nador,Preparatory,Economics,3.5,65.5,10.0,12.4,18.6,16.2,17.6,16.2
+1400,Adam,Amrani,20.0,,Fes,Master,Biology,3.8,93.7,3.0,13.2,18.0,11.3,12.7,13.8
+1401,Aya,Idrissi,26.0,Male,Casablanca,Master,Biology,4.9,100.0,3.0,20.0,20.0,20.0,20.0,20.0
+1402,Imane,Naciri,24.0,Male,Fes,Preparatory,Computer Science,1.8,79.5,8.0,12.2,13.6,16.4,13.9,14.0
+1403,Youssef,El Amrani,20.0,Male,Rabat,Master,Mathematics,1.7,86.2,7.0,15.8,16.3,16.4,20.0,17.1
+1404,Hiba,El Amrani,26.0,Female,Oujda,Master,Economics,1.9,60.9,11.0,11.1,12.3,10.3,6.3,
+1405,Hamza,Zerouali,22.0,Female,Al Hoceima,Bachelor,Computer Science,3.9,130.0,5.0,15.1,20.0,17.2,11.3,15.9
+1406,Adam,Alaoui,22.0,Male,Oujda,Master,Computer Science,,72.2,9.0,14.8,15.4,14.7,,14.3
+1407,Aya,Idrissi,21.0,Female,Taza,Bachelor,Mathematics,2.9,87.4,4.0,17.4,19.3,11.7,9.0,
+1408,Hiba,Chraibi,19.0,Male,Rabat,Bachelor,Physics,0.5,66.3,,9.4,12.6,10.6,5.4,9.5
+1409,Sara,Idrissi,26.0,Male,Casablanca,Preparatory,Computer Science,0.9,91.5,2.0,13.2,9.5,13.4,12.2,12.1
+1410,Rayan,Amrani,18.0,Male,Al Hoceima,Bachelor,Computer Science,2.3,97.3,0.0,12.2,13.3,9.1,10.8,11.4
+1411,Rayan,Berrada,19.0,Female,Fes,Master,Mathematics,2.7,75.6,8.0,6.2,14.9,9.7,8.3,9.8
+1412,Hiba,El Fassi,20.0,Female,Fes,Bachelor,Physics,2.9,71.4,8.0,4.5,13.3,4.8,6.0,7.2
+1413,Omar,Bennani,20.0,Male,Driouch,Bachelor,Physics,3.6,59.1,10.0,9.1,14.8,14.3,9.3,11.9
+1414,Omar,El Amrani,19.0,Male,Fes,Preparatory,Economics,3.0,81.8,4.0,14.1,16.3,16.8,20.0,16.8
+1415,Lina,El Amrani,18.0,Female,Rabat,Bachelor,Biology,5.1,78.0,4.0,12.2,11.8,11.2,10.1,11.3
+1416,Salma,Mansouri,24.0,Male,Fes,Master,Computer Science,2.5,66.4,11.0,10.8,11.0,10.3,5.1,
+1417,Hamza,El Amrani,26.0,Male,Fes,Master,Economics,2.2,90.4,4.0,20.0,20.0,16.7,20.0,19.2
+1418,Yassine,Mansouri,19.0,Male,Driouch,Preparatory,Computer Science,4.2,79.6,4.0,14.8,15.4,12.4,13.4,14.0
+1419,Imane,Idrissi,20.0,Male,Oujda,Bachelor,Mathematics,1.2,72.1,10.0,11.5,14.0,9.9,19.2,13.6
+1420,Omar,El Fassi,22.0,Male,Nador,Master,Mathematics,4.1,78.3,5.0,12.2,17.6,15.7,15.8,15.3
+1421,Imane,Amrani,26.0,Male,Driouch,Master,Economics,3.7,97.9,0.0,18.1,16.9,20.0,20.0,18.8
+1422,Mehdi,Amrani,24.0,Male,Driouch,Bachelor,Mathematics,3.3,92.2,5.0,11.1,10.5,10.1,14.5,11.6
+1423,Nadia,Alaoui,24.0,Female,Fes,Bachelor,Biology,5.9,83.4,4.0,17.9,17.9,19.4,15.8,17.8
+1424,Mehdi,Naciri,23.0,Male,Al Hoceima,Bachelor,Mathematics,2.6,92.4,2.0,15.1,15.0,8.7,7.5,11.6
+1425,Kawtar,Zerouali,21.0,Female,Rabat,Master,Biology,6.6,71.1,8.0,20.0,20.0,20.0,20.0,20.0
+1426,Lina,Mansouri,19.0,Male,Casablanca,Bachelor,Biology,3.2,85.4,7.0,12.3,10.5,8.7,12.2,10.9
+1427,Sara,El Amrani,25.0,Female,Fes,Bachelor,Physics,1.6,86.8,4.0,7.6,7.4,10.9,5.5,7.8
+1428,Lina,Chraibi,25.0,Female,Al Hoceima,Master,Computer Science,3.6,79.4,4.0,10.9,14.3,13.1,8.5,11.7
+1429,Amine,Chraibi,18.0,Female,Al Hoceima,Master,Economics,1.9,90.2,5.0,9.0,13.3,15.6,1.1,9.8
+1430,Ilyas,Chraibi,,Female,Oujda,Bachelor,Physics,2.4,75.6,6.0,15.3,20.0,19.5,19.1,18.5
+1431,Lina,Tazi,18.0,Male,Fes,Bachelor,Mathematics,4.1,91.1,7.0,20.0,20.0,20.0,20.0,20.0
+1432,Hiba,El Fassi,24.0,Male,Taza,Bachelor,Physics,4.3,91.6,3.0,16.1,16.9,17.6,14.6,16.3
+1433,Meryem,Chraibi,25.0,Male,Al Hoceima,XYZ,Mathematics,2.6,50.0,9.0,6.1,8.3,14.7,3.4,8.1
+1434,Mehdi,Tazi,19.0,Male,Fes,Preparatory,Mathematics,5.0,99.3,2.0,,13.0,8.3,7.9,10.9
+1619,Yassine,Naciri,18.0,Female,Berkane,Master,Physics,5.4,100.0,2.0,15.1,17.5,19.3,20.0,18.0
+1436,Ilyas,Mansouri,,Male,Oujda,Master,Mathematics,5.7,77.6,10.0,12.4,16.9,17.0,14.6,15.2
+1437,Rayan,Berrada,23.0,Female,Oujda,Bachelor,Physics,4.3,97.3,5.0,14.8,15.3,14.7,15.3,15.0
+1410,Rayan,Amrani,18.0,Male,Al Hoceima,Bachelor,Computer Science,2.3,97.3,0.0,12.2,13.3,9.1,10.8,11.4
+1439,Ilyas,Naciri,18.0,Female,Nador,Bachelor,Mathematics,0.7,67.4,11.0,14.4,11.1,9.7,19.3,13.6
+1440,Amine,Tazi,21.0,Male,Casablanca,Bachelor,Economics,3.0,71.9,7.0,14.0,14.2,19.1,14.8,15.5
+1441,Sara,Mansouri,26.0,Male,Taza,Bachelor,Biology,2.2,97.3,2.0,15.3,18.4,10.6,16.8,15.3
+1442,Youssef,Bennani,20.0,Male,Rabat,Bachelor,Biology,3.7,61.9,8.0,11.8,19.5,11.6,8.7,12.9
+1443,Kawtar,Idrissi,19.0,,Al Hoceima,Master,Computer Science,2.6,98.5,0.0,13.3,12.9,19.9,11.2,14.3
+1444,Amine,Mansouri,22.0,Female,Fes,Bachelor,,3.3,84.3,4.0,11.4,11.2,15.7,13.8,13.0
+1445,Rayan,Amrani,22.0,Male,Taza,Bachelor,Computer Science,6.3,70.7,10.0,20.0,17.7,19.0,15.4,18.0
+1446,Omar,Chraibi,23.0,Male,Berkane,Bachelor,Economics,3.2,78.0,8.0,19.7,16.4,14.3,16.8,16.8
+1447,Kawtar,Chraibi,20.0,Female,Rabat,Preparatory,Mathematics,4.1,72.8,8.0,12.2,14.1,11.7,8.9,11.7
+1448,Salma,Idrissi,26.0,Female,Taza,Master,Biology,3.2,95.4,0.0,15.0,13.1,10.3,110.0,10.9
+1449,Aya,Mansouri,22.0,Male,Rabat,Preparatory,Computer Science,3.6,93.8,2.0,16.2,14.1,14.9,19.2,16.1
+1450,Hamza,Idrissi,20.0,,Nador,Preparatory,Biology,3.5,64.4,8.0,13.0,12.9,90.0,9.6,11.1
+1451,Aya,Alaoui,26.0,Male,Oujda,Preparatory,Mathematics,4.2,80.2,8.0,15.7,15.9,20.0,12.7,16.1
+1452,Anas,El Amrani,26.0,Male,Oujda,Master,Biology,5.2,74.6,10.0,20.0,17.1,18.9,20.0,19.0
+1453,Rayan,Chraibi,22.0,Female,Rabat,Bachelor,Computer Science,6.0,100.0,3.0,20.0,20.0,20.0,19.7,19.9
+1454,Amine,Zerouali,18.0,Female,Taza,Bachelor,Mathematics,4.0,68.8,7.0,15.2,11.5,20.0,19.7,16.6
+1455,Hiba,Tazi,23.0,Male,Berkane,Bachelor,Mathematics,4.4,100.0,0.0,15.9,14.1,17.3,15.2,25.0
+1456,Amine,Amrani,22.0,Female,Berkane,Master,Biology,1.8,84.6,1.0,17.1,13.1,15.5,14.7,15.1
+1457,Nadia,Naciri,19.0,Female,Fes,Bachelor,Economics,3.4,71.1,11.0,11.6,18.1,15.3,16.9,15.5
+1458,Aya,El Fassi,23.0,Female,Al Hoceima,Bachelor,Biology,4.9,76.9,6.0,18.5,17.5,17.1,18.7,18.0
+1459,Rayan,Naciri,25.0,Female,Al Hoceima,Master,Physics,4.8,75.4,6.0,18.2,20.0,20.0,20.0,19.6
+1460,Hamza,Idrissi,18.0,Male,Taza,Bachelor,Economics,3.8,69.7,12.0,16.1,9.7,14.0,14.9,13.7
+1461,Ilyas,Tazi,24.0,Female,Rabat,Bachelor,Economics,4.8,86.1,7.0,14.7,11.6,12.0,17.7,14.0
+1462,Omar,Mansouri,19.0,Female,Nador,Bachelor,Economics,4.2,70.3,8.0,12.4,15.1,12.5,15.5,13.9
+1463,Lina,Chraibi,24.0,Female,Al Hoceima,Master,Biology,5.3,58.8,,16.3,9.9,19.9,18.9,16.2
+1464,Kawtar,El Fassi,21.0,Female,Nador,Bachelor,Biology,3.9,80.4,6.0,18.6,20.0,20.0,18.5,19.3
+1465,Ilyas,Tazi,18.0,Male,Driouch,Bachelor,Physics,3.0,63.4,11.0,18.2,8.0,17.1,8.8,13.0
+1466,Rayan,Zerouali,26.0,Male,Rabat,Bachelor,Physics,4.0,76.0,10.0,20.0,20.0,20.0,20.0,20.0
+1467,Nour,Alaoui,19.0,Female,Al Hoceima,Master,Economics,0.5,74.1,8.0,6.3,2.8,8.1,5.6,5.7
+1468,Amine,Alaoui,23.0,Female,Oujda,Bachelor,Economics,4.1,74.5,9.0,15.3,18.5,,14.0,16.8
+1656,Nadia,El Amrani,22.0,Male,Al Hoceima,Bachelor,Mathematics,3.6,88.0,7.0,20.0,16.2,18.3,16.0,17.6
+1470,Rayan,Alaoui,26.0,Male,Oujda,Preparatory,Economics,0.9,85.7,2.0,12.8,,14.8,5.4,9.0
+1471,Aya,Idrissi,24.0,Male,Nador,Preparatory,Biology,4.2,87.9,6.0,20.0,20.0,20.0,20.0,20.0
+1472,Adam,El Fassi,25.0,Male,Driouch,Bachelor,Economics,4.2,63.7,9.0,14.7,9.5,18.0,14.9,14.3
+1473,Sara,Idrissi,21.0,Male,Fes,Bachelor,Biology,1.8,77.2,2.0,7.0,12.9,14.1,12.6,11.6
+1474,Mehdi,El Amrani,22.0,Female,Berkane,Bachelor,Economics,2.4,87.6,0.0,16.8,13.4,14.3,12.8,14.3
+1475,Meryem,Berrada,23.0,Female,Al Hoceima,Master,Biology,5.6,72.7,6.0,16.8,12.1,12.4,6.3,11.9
+1476,Amine,Chraibi,25.0,Female,Fes,Bachelor,Computer Science,2.8,95.9,3.0,12.9,10.0,12.7,12.2,12.0
+1477,Anas,Zerouali,25.0,Female,Driouch,Preparatory,Biology,6.9,70.6,9.0,16.2,20.0,20.0,20.0,19.0
+1587,Hiba,Zerouali,24.0,Female,Oujda,Bachelor,Economics,4.2,84.6,6.0,18.1,18.0,11.5,12.4,15.0
+1479,Aya,El Fassi,23.0,Male,Taza,Master,Economics,4.1,78.0,10.0,11.1,17.0,13.7,12.7,13.6
+1480,Rayan,Bennani,18.0,Male,Oujda,Bachelor,Mathematics,5.9,87.0,2.0,20.0,20.0,17.1,14.9,18.0
+1481,Rayan,El Amrani,20.0,Male,Fes,Preparatory,Physics,3.7,,7.0,20.0,14.6,20.0,13.9,17.1
+1482,Nadia,Tazi,25.0,Female,Casablanca,Master,Economics,2.0,81.7,6.0,15.3,19.4,14.9,20.0,17.4
+1042,Adam,Idrissi,24.0,Male,Oujda,Master,Computer Science,5.5,82.2,5.0,16.4,14.3,20.0,18.1,17.2
+1484,Salma,Mansouri,25.0,Male,Driouch,Bachelor,Economics,3.4,76.2,7.0,12.4,19.7,18.3,18.6,17.2
+1485,Rayan,Idrissi,22.0,Female,Al Hoceima,Master,Computer Science,1.5,90.8,0.0,11.0,14.4,12.2,7.7,11.3
+1486,Salma,Amrani,20.0,Male,Fes,Preparatory,Biology,3.1,87.9,7.0,11.0,9.7,16.3,11.5,12.1
+1487,Kawtar,Berrada,21.0,Male,Berkane,Preparatory,Physics,2.4,83.9,4.0,8.1,10.6,8.7,12.9,10.1
+1488,Anas,Tazi,22.0,Female,Nador,Master,Economics,4.9,79.8,10.0,14.2,15.3,20.0,12.4,15.5
+1489,Youssef,Mansouri,24.0,Male,Casablanca,Master,Mathematics,3.6,94.6,2.0,13.7,17.4,16.3,18.0,16.4
+1490,Aya,El Amrani,23.0,Male,Fes,Bachelor,Physics,3.1,82.2,8.0,9.8,11.5,11.5,10.4,10.8
+1491,Adam,Naciri,26.0,Female,Fes,Master,Physics,3.3,81.3,6.0,11.9,15.9,19.6,16.9,16.1
+1492,Yassine,Chraibi,25.0,Female,Berkane,Preparatory,Computer Science,3.8,86.3,4.0,18.8,15.7,14.3,15.4,16.0
+1493,Hamza,Chraibi,24.0,Female,Oujda,Master,Physics,4.4,100.0,0.0,14.9,20.0,20.0,20.0,18.7
+1494,Nadia,Tazi,23.0,Female,Taza,Bachelor,Economics,2.0,68.9,9.0,9.6,14.6,15.0,15.8,13.8
+1495,Anas,Zerouali,20.0,Female,Rabat,Bachelor,Biology,1.9,94.2,3.0,100.0,14.5,10.8,14.0,13.0
+1496,Youssef,Naciri,21.0,Male,Berkane,Master,Biology,5.2,62.3,9.0,17.5,16.0,19.3,20.0,18.2
+1497,Nour,El Amrani,19.0,Female,Taza,Preparatory,Mathematics,2.9,120.0,4.0,15.3,12.2,15.9,11.9,13.8
+1498,Nadia,El Fassi,-3.0,Female,Al Hoceima,Bachelor,Economics,1.4,100.0,0.0,18.2,13.7,20.0,17.8,17.4
+1499,Ilyas,Amrani,26.0,Female,Oujda,Bachelor,Computer Science,4.2,90.9,8.0,16.7,14.3,15.5,20.0,16.6
+1500,Omar,Berrada,0.0,Female,Berkane,Preparatory,Biology,4.2,87.0,4.0,18.5,14.8,20.0,13.7,16.8
+1501,Kawtar,El Fassi,19.0,Female,Berkane,Master,Biology,1.2,78.3,10.0,11.8,15.8,10.8,12.0,12.6
+1502,Adam,Naciri,23.0,Female,Al Hoceima,Bachelor,Biology,3.8,85.4,4.0,10.3,14.0,14.3,14.6,13.3
+1503,Imane,Berrada,26.0,Male,Taza,Bachelor,Physics,4.6,82.0,6.0,17.4,14.7,10.5,9.9,13.1
+1504,Amine,El Fassi,25.0,Male,Al Hoceima,Bachelor,Mathematics,4.1,75.6,4.0,9.7,5.8,11.5,14.4,10.4
+1505,Mehdi,El Fassi,20.0,Female,Al Hoceima,Bachelor,Economics,4.4,81.5,5.0,15.5,16.1,16.2,14.9,15.7
+1506,Ilyas,El Amrani,22.0,Male,Driouch,Master,Economics,1.4,87.4,5.0,10.5,9.1,7.7,9.3,9.2
+1507,Meryem,El Amrani,22.0,Male,Nador,Master,Mathematics,4.0,75.8,10.0,17.3,15.2,19.2,16.4,17.0
+1508,Yassine,El Fassi,20.0,Male,Berkane,Master,Physics,3.0,75.3,8.0,16.3,18.0,16.7,17.2,17.0
+1509,Yassine,El Amrani,20.0,Male,Taza,Master,Economics,2.8,68.7,12.0,13.1,9.6,8.9,9.9,10.4
+1510,Yassine,Zerouali,20.0,Female,Driouch,Bachelor,Physics,4.8,89.7,5.0,13.9,11.5,17.4,18.3,15.3
+1511,Mehdi,El Fassi,26.0,Male,Nador,Bachelor,Mathematics,5.7,91.5,6.0,15.2,18.1,17.0,13.3,15.9
+1512,Sara,Mansouri,24.0,Male,Al Hoceima,Bachelor,Mathematics,6.2,87.8,4.0,16.4,18.6,18.0,20.0,18.2
+1513,Aya,Idrissi,25.0,Female,Berkane,Bachelor,Physics,5.5,96.6,7.0,14.6,15.3,17.2,11.8,14.7
+1514,Hiba,Berrada,25.0,Male,Fes,Master,Mathematics,3.3,86.1,4.0,17.8,13.8,19.2,14.8,16.4
+1515,Kawtar,Tazi,26.0,Female,Al Hoceima,Bachelor,Mathematics,4.0,89.7,2.0,16.8,9.7,17.5,12.5,14.1
+1516,Hiba,Mansouri,18.0,Female,Taza,Master,Computer Science,4.7,88.6,1.0,18.8,20.0,19.8,20.0,19.6
+1517,Nour,Idrissi,25.0,Female,Rabat,Bachelor,Mathematics,3.7,83.9,10.0,16.7,19.6,13.0,10.5,15.0
+1518,Meryem,Berrada,18.0,Female,Nador,Bachelor,Economics,3.7,78.6,8.0,13.5,14.0,14.3,14.7,14.1
+1103,Adam,Bennani,25.0,Female,Taza,Bachelor,Biology,1.9,76.6,8.0,15.9,9.5,14.4,6.9,11.7
+1520,Sara,El Fassi,23.0,Male,Casablanca,Master,Computer Science,3.4,79.6,9.0,14.9,16.2,12.8,16.6,15.1
+1521,Ilyas,Mansouri,21.0,Male,Al Hoceima,Master,Biology,2.4,77.0,8.0,15.2,15.8,14.6,19.9,16.4
+1522,Rayan,El Fassi,19.0,Female,Nador,Preparatory,Physics,2.9,90.2,7.0,13.7,18.0,14.5,19.3,16.4
+1523,Salma,Berrada,19.0,Female,Berkane,Bachelor,Physics,4.5,88.0,1.0,20.0,20.0,20.0,20.0,20.0
+1524,Amine,El Amrani,25.0,Male,Nador,Master,Physics,3.5,68.1,8.0,19.0,9.5,17.4,19.1,16.2
+1525,Amine,Idrissi,20.0,Female,Al Hoceima,Master,Physics,4.0,98.5,0.0,11.6,17.2,18.1,9.6,14.1
+1526,Lina,Idrissi,,Male,Berkane,Bachelor,Physics,4.5,83.9,1.0,11.4,12.5,12.5,15.8,13.0
+1527,Omar,El Amrani,26.0,Male,Taza,Bachelor,Economics,2.9,71.7,10.0,16.2,10.9,12.2,12.6,13.0
+1528,Aya,Zerouali,19.0,Female,Taza,Bachelor,Biology,4.6,99.3,1.0,12.8,14.3,14.9,14.3,14.1
+1529,Adam,Berrada,26.0,Male,Rabat,Bachelor,Biology,4.1,92.5,4.0,20.0,20.0,19.9,14.2,18.5
+1530,Hamza,Berrada,26.0,Male,Al Hoceima,Preparatory,Physics,1.6,69.8,13.0,15.1,8.2,10.5,14.4,12.0
+1531,Nour,Chraibi,23.0,Female,Berkane,Bachelor,Mathematics,5.7,100.0,0.0,16.2,20.0,18.7,13.9,17.2
+1532,Mehdi,Naciri,19.0,Male,Casablanca,Master,Computer Science,2.7,92.9,2.0,13.0,18.8,16.3,17.0,16.3
+1533,Lina,Tazi,19.0,Male,Berkane,Master,Physics,1.0,84.9,5.0,20.0,17.0,16.8,13.0,16.7
+1534,Nadia,Mansouri,20.0,Female,Oujda,Bachelor,Biology,1.9,100.0,3.0,15.2,11.8,15.5,11.6,13.5
+1535,Meryem,Bennani,23.0,Female,Nador,Master,Mathematics,2.0,86.9,3.0,12.0,10.2,12.3,16.8,12.8
+1178,Lina,Alaoui,19.0,Female,Oujda,Master,Computer Science,5.3,94.0,2.0,13.8,15.3,18.7,15.4,15.8
+1537,Rayan,Alaoui,22.0,Male,Fes,Master,Economics,3.1,,9.0,15.8,12.5,19.0,20.0,16.8
+1538,Salma,Bennani,19.0,Female,Casablanca,Bachelor,Economics,3.0,92.0,4.0,11.0,17.2,12.9,19.0,15.0
+1539,Omar,Chraibi,22.0,Female,Casablanca,Bachelor,Physics,4.4,90.7,0.0,18.8,16.1,17.6,14.1,16.7
+1540,Meryem,El Amrani,18.0,Male,Taza,Bachelor,Economics,4.0,85.2,2.0,14.4,16.1,17.5,20.0,17.0
+1541,Hiba,Alaoui,24.0,Female,Driouch,Master,Computer Science,4.0,75.5,10.0,19.1,11.3,20.0,11.7,15.5
+1093,Rayan,Naciri,25.0,,Rabat,Master,Physics,2.2,84.8,5.0,14.5,15.2,11.4,14.8,14.0
+1543,Imane,Naciri,19.0,Female,Al Hoceima,Master,Computer Science,4.4,84.2,3.0,9.4,13.8,14.6,10.4,12.0
+1544,Adam,Chraibi,19.0,,Driouch,Bachelor,Economics,0.5,69.0,8.0,7.2,4.2,9.1,5.3,6.4
+1545,Anas,Idrissi,25.0,Female,Rabat,Preparatory,Physics,3.0,67.3,9.0,4.5,12.6,15.5,13.0,11.4
+1546,Anas,Zerouali,18.0,Female,Fes,Bachelor,Mathematics,0.5,91.8,5.0,9.7,10.2,13.9,13.0,11.7
+1547,Amine,Idrissi,21.0,Unknown,Al Hoceima,Preparatory,Computer Science,3.6,53.8,10.0,15.3,13.8,17.0,18.6,16.2
+1548,Omar,Amrani,23.0,Female,Al Hoceima,Master,Physics,3.5,87.5,2.0,16.9,17.4,15.0,15.5,16.2
+1549,Nadia,Idrissi,22.0,Male,Rabat,Master,Mathematics,5.1,79.3,7.0,12.8,10.9,19.5,17.9,15.3
+1550,Salma,Alaoui,24.0,Female,Fes,Bachelor,Computer Science,5.3,100.0,1.0,17.6,15.7,15.1,16.4,16.2
+1551,Aya,Bennani,25.0,Male,Oujda,Master,Computer Science,3.8,79.1,7.0,16.1,18.9,18.8,15.0,17.2
+1552,Rayan,Berrada,21.0,Female,Nador,Master,Economics,2.7,92.9,0.0,19.3,20.0,17.2,17.9,18.6
+1553,Nour,El Amrani,25.0,Female,Taza,Bachelor,Economics,4.2,80.2,7.0,17.4,18.7,17.4,18.2,17.9
+1554,Imane,Bennani,20.0,Male,Rabat,Master,Mathematics,2.7,86.4,7.0,14.8,11.3,,14.9,13.2
+1555,Anas,Idrissi,26.0,Male,,Bachelor,Physics,3.5,93.8,4.0,12.4,14.1,13.9,10.8,12.8
+1556,Salma,Zerouali,22.0,Female,Berkane,Master,Mathematics,5.0,79.4,6.0,20.0,,20.0,20.0,20.0
+1557,Lina,El Amrani,24.0,Male,Taza,Master,Physics,2.7,97.0,2.0,12.8,16.3,13.5,10.3,13.2
+1558,Lina,El Amrani,25.0,Female,Casablanca,Preparatory,Computer Science,4.7,73.1,6.0,10.1,11.8,17.7,15.1,13.7
+1559,Ilyas,Zerouali,25.0,Female,Nador,Master,Biology,4.5,88.5,4.0,13.3,18.4,13.8,20.0,16.4
+1560,Hamza,El Amrani,25.0,Female,Driouch,Bachelor,Economics,2.1,96.1,4.0,14.2,20.0,15.3,12.7,15.6
+1561,Amine,Naciri,22.0,Male,Al Hoceima,Master,Biology,5.0,92.9,3.0,14.9,16.8,20.0,17.4,17.3
+1562,Mehdi,Chraibi,18.0,Male,Oujda,Bachelor,Mathematics,4.5,100.0,0.0,18.0,13.0,,19.5,15.8
+1563,Rayan,Zerouali,22.0,Male,Berkane,Master,Biology,3.7,75.8,6.0,6.5,7.0,16.6,4.4,8.6
+1564,Ilyas,El Fassi,19.0,Female,Taza,Master,Physics,2.4,68.5,9.0,5.1,12.7,10.2,8.7,9.2
+1639,Youssef,Tazi,25.0,Female,Driouch,Bachelor,Physics,2.0,94.3,0.0,13.3,10.4,9.1,14.1,11.7
+1566,Hamza,El Amrani,20.0,Male,Berkane,Bachelor,Mathematics,2.7,92.9,4.0,16.4,16.7,16.3,4.8,13.5
+1567,Nour,El Fassi,20.0,Male,Casablanca,Bachelor,Biology,4.3,91.0,4.0,12.3,13.3,17.4,11.8,13.7
+1568,Kawtar,Mansouri,20.0,Male,Berkane,Master,Economics,2.1,86.2,6.0,13.0,15.5,14.5,16.5,14.9
+1569,Kawtar,Zerouali,23.0,Male,Driouch,Bachelor,Economics,4.2,71.5,11.0,18.2,15.2,18.8,18.8,17.8
+1570,Salma,Bennani,23.0,Female,Fes,Bachelor,Mathematics,1.6,94.2,4.0,16.8,13.5,17.8,16.9,16.2
+1571,Nadia,Bennani,26.0,Male,Nador,Bachelor,Economics,3.2,70.3,7.0,14.3,12.7,18.9,16.7,15.6
+1572,Youssef,Alaoui,21.0,Male,Rabat,Master,Biology,3.7,98.9,0.0,19.9,13.6,19.2,17.9,17.6
+1573,Youssef,Naciri,20.0,Male,Rabat,Bachelor,Computer Science,7.2,100.0,1.0,17.2,20.0,,20.0,19.3
+1574,Sara,Alaoui,18.0,Female,Casablanca,Master,Mathematics,1.4,89.4,3.0,14.5,14.1,17.3,13.4,14.8
+1575,Yassine,Amrani,18.0,Male,Berkane,Preparatory,Computer Science,5.7,92.0,1.0,19.3,20.0,15.8,19.7,18.7
+1576,Aya,Idrissi,21.0,Male,Driouch,Master,Computer Science,3.7,79.1,5.0,16.9,16.0,20.0,15.6,17.1
+1577,Hiba,Berrada,26.0,Male,Al Hoceima,Bachelor,Biology,4.1,63.3,9.0,16.0,13.8,16.4,20.0,16.6
+1578,Sara,Zerouali,22.0,Female,Nador,Bachelor,Mathematics,3.7,77.8,5.0,17.0,16.1,20.0,20.0,18.3
+1579,Sara,Mansouri,26.0,M,Taza,Bachelor,Computer Science,4.2,71.9,7.0,15.3,18.5,16.1,19.6,17.4
+1580,Adam,El Fassi,18.0,Male,Taza,Master,Computer Science,3.3,67.6,11.0,12.2,13.3,18.2,13.5,14.3
+1581,Lina,Amrani,18.0,Female,Taza,Master,Biology,5.7,100.0,1.0,20.0,19.0,20.0,18.6,19.4
+1582,Ilyas,Naciri,25.0,Male,Driouch,Bachelor,Physics,2.8,88.3,9.0,10.2,13.1,14.9,16.7,13.7
+1583,Rayan,Chraibi,18.0,Female,Rabat,Bachelor,Economics,5.2,89.6,4.0,15.2,17.3,16.0,17.5,16.5
+1584,Rayan,Berrada,18.0,Female,Oujda,Bachelor,Mathematics,2.5,81.3,5.0,13.6,19.2,18.9,15.3,16.8
+1585,Aya,Zerouali,21.0,Male,Al Hoceima,Bachelor,Economics,3.4,82.9,5.0,17.0,17.2,18.0,14.1,16.6
+1586,Anas,Mansouri,26.0,Female,Al Hoceima,Preparatory,Biology,1.9,96.6,2.0,6.1,13.3,14.5,12.8,11.7
+1587,Hiba,Zerouali,24.0,Female,Oujda,Bachelor,Economics,4.2,84.6,6.0,18.1,18.0,11.5,12.4,15.0
+1588,Hamza,Zerouali,18.0,Female,Al Hoceima,Bachelor,Physics,5.7,91.4,7.0,16.3,14.5,18.6,20.0,17.4
+1589,Kawtar,El Fassi,25.0,Male,Berkane,Bachelor,Mathematics,3.4,82.6,4.0,11.8,5.9,10.5,13.2,10.4
+1590,Imane,Idrissi,25.0,Female,Nador,Bachelor,Mathematics,3.2,80.9,7.0,12.8,10.8,15.4,19.2,14.6
+1591,Mehdi,Zerouali,25.0,Female,Driouch,Bachelor,Physics,1.8,68.1,9.0,11.8,7.9,15.0,14.1,12.2
+1592,Anas,Zerouali,26.0,Male,Casablanca,Bachelor,Physics,3.2,61.3,8.0,18.1,15.7,13.2,8.9,14.0
+1593,Ilyas,Bennani,20.0,Female,Casablanca,Bachelor,Computer Science,1.1,81.9,7.0,15.3,16.9,16.9,16.7,16.4
+1594,Youssef,Chraibi,26.0,Male,Fes,Bachelor,Computer Science,2.1,85.7,7.0,13.2,10.3,13.7,16.9,13.5
+1595,Nour,Chraibi,20.0,Male,Casablanca,Master,Physics,3.8,69.6,7.0,12.7,4.8,7.9,9.8,8.8
+1596,Imane,Mansouri,25.0,Male,Berkane,Master,Computer Science,5.5,84.6,5.0,11.4,16.5,12.6,10.2,12.7
+1597,Nadia,Zerouali,23.0,Male,Casablanca,Bachelor,Physics,7.7,85.6,1.0,19.3,16.4,19.1,20.0,18.7
+1598,Rayan,Berrada,25.0,Male,Fes,Preparatory,Mathematics,2.6,59.1,9.0,13.9,18.0,10.4,13.8,14.0
+1599,Hamza,Zerouali,23.0,Male,Oujda,Bachelor,Mathematics,5.7,74.0,10.0,14.3,11.7,17.6,20.0,15.9
+1600,Aya,Chraibi,23.0,Male,Oujda,Preparatory,Computer Science,3.9,89.9,3.0,16.6,16.6,20.0,16.7,17.5
+1601,Ilyas,Alaoui,23.0,Male,Berkane,Preparatory,Physics,3.3,89.6,1.0,16.0,11.0,20.0,14.4,15.4
+1602,Nadia,El Fassi,25.0,Male,Nador,Bachelor,Computer Science,4.1,71.2,9.0,15.8,16.6,16.0,19.5,17.0
+1603,Sara,Bennani,24.0,Male,Berkane,Bachelor,Economics,3.6,86.9,3.0,13.8,11.1,17.3,10.5,13.2
+1604,Adam,Zerouali,19.0,Female,Al Hoceima,Preparatory,Biology,3.7,97.3,1.0,20.0,15.7,20.0,18.2,18.5
+1605,Yassine,Naciri,25.0,Male,Berkane,Bachelor,Biology,2.9,94.3,4.0,18.1,10.7,15.4,14.6,14.7
+1606,Salma,Amrani,22.0,Female,Fes,Bachelor,Economics,1.4,83.9,3.0,7.8,12.6,9.4,13.5,10.8
+1607,Lina,Chraibi,20.0,Female,Al Hoceima,Master,Biology,1.2,-15.0,4.0,5.4,9.4,6.5,9.2,7.6
+1608,Kawtar,Idrissi,22.0,Female,Berkane,Master,Biology,4.5,77.4,7.0,11.3,20.0,17.7,16.3,16.3
+1609,Ilyas,Tazi,26.0,Female,Rabat,Preparatory,Economics,3.1,90.6,5.0,20.0,15.0,17.8,15.8,17.2
+1610,Lina,Zerouali,25.0,Female,Taza,Master,Mathematics,2.6,87.3,7.0,20.0,20.0,18.8,20.0,19.7
+1611,Youssef,Bennani,25.0,Male,Berkane,Preparatory,Physics,3.5,92.6,2.0,16.9,11.8,12.5,20.0,15.3
+1612,Yassine,Amrani,22.0,Female,Al Hoceima,Master,Biology,4.7,86.6,6.0,11.3,13.6,17.4,16.8,14.8
+1613,Hiba,Tazi,25.0,Female,Fes,Master,Economics,3.8,94.8,1.0,12.7,11.1,12.2,13.0,12.2
+1614,Salma,Chraibi,21.0,Female,Driouch,Master,Mathematics,2.5,86.1,8.0,16.8,16.9,17.1,11.4,15.6
+1615,Adam,Mansouri,24.0,Female,Casablanca,Preparatory,Computer Science,5.3,94.4,0.0,12.3,16.0,16.7,10.9,14.0
+1616,Amine,Alaoui,23.0,Female,Al Hoceima,Preparatory,Computer Science,5.9,95.4,5.0,20.0,20.0,17.9,19.5,19.4
+1617,Youssef,Bennani,20.0,Male,Casablanca,Preparatory,Mathematics,4.2,75.3,6.0,20.0,15.4,18.6,16.2,17.6
+1618,Ilyas,Bennani,20.0,Female,Casablanca,Master,Biology,5.0,63.3,14.0,15.0,20.0,17.7,17.3,17.5
+1619,Yassine,Naciri,18.0,Female,Berkane,Master,Physics,5.4,100.0,2.0,15.1,17.5,19.3,20.0,18.0
+1620,Youssef,Alaoui,19.0,Female,Driouch,Bachelor,Computer Science,5.2,88.1,2.0,16.9,18.1,20.0,20.0,18.8
+1621,Aya,Chraibi,21.0,Male,Berkane,Preparatory,Biology,4.4,64.4,9.0,19.9,13.8,13.5,15.4,15.6
+1622,Nour,Bennani,22.0,Female,Rabat,Bachelor,Physics,4.4,76.4,8.0,16.4,12.1,15.9,9.9,13.6
+1623,Yassine,Naciri,19.0,Female,Casablanca,Bachelor,Mathematics,4.3,94.3,5.0,20.0,20.0,20.0,20.0,20.0
+1624,Nadia,Zerouali,21.0,Female,Fes,Bachelor,Biology,1.9,81.6,5.0,12.2,13.0,12.4,11.9,12.4
+1625,Hiba,Idrissi,23.0,Female,Fes,Master,Mathematics,4.6,78.9,6.0,,19.0,18.9,12.9,16.8
+1626,Anas,El Amrani,20.0,Female,Rabat,Master,Economics,1.5,100.0,3.0,8.8,5.8,8.4,8.9,8.0
+1627,Rayan,Tazi,21.0,Female,Oujda,Bachelor,???,2.3,72.4,8.0,15.8,20.0,18.3,20.0,18.5
+1628,Kawtar,Mansouri,21.0,Male,Driouch,Bachelor,Physics,5.5,75.4,5.0,20.0,20.0,20.0,13.6,18.4
+1629,Yassine,Mansouri,22.0,Female,Rabat,Bachelor,Economics,4.8,87.5,2.0,18.5,14.9,19.2,14.4,16.8
+1630,Omar,Chraibi,21.0,Male,Nador,Bachelor,Mathematics,5.7,120.0,4.0,19.3,18.9,18.2,19.4,19.0
+1631,Adam,El Fassi,24.0,Male,Al Hoceima,Bachelor,Biology,3.1,91.0,6.0,15.9,15.9,19.7,18.9,17.6
+1632,Nour,Chraibi,20.0,Female,Oujda,Master,Computer Science,1.8,95.9,5.0,11.8,12.2,15.4,10.1,12.4
+1633,Nour,El Amrani,21.0,Female,Casablanca,Bachelor,Mathematics,3.1,87.4,6.0,18.3,14.2,17.6,13.7,16.0
+1634,Adam,El Amrani,21.0,Female,Fes,Bachelor,Biology,3.7,,4.0,17.6,14.8,,15.8,14.7
+1635,Meryem,Zerouali,19.0,Male,Casablanca,Bachelor,Physics,3.6,81.9,7.0,14.9,17.8,14.0,12.0,14.7
+1636,Adam,El Fassi,24.0,Female,Rabat,Master,Computer Science,5.2,85.8,3.0,20.0,16.6,20.0,20.0,19.2
+1637,Hiba,Amrani,20.0,Female,Taza,Preparatory,Physics,3.0,86.3,4.0,16.9,14.0,15.4,13.8,15.0
+1638,Rayan,Chraibi,20.0,Female,Rabat,Bachelor,Mathematics,4.0,87.6,2.0,12.2,12.5,13.9,9.6,12.0
+1639,Youssef,Tazi,25.0,Female,Driouch,Bachelor,Physics,2.0,94.3,0.0,13.3,10.4,9.1,14.1,11.7
+1640,Yassine,El Fassi,26.0,,Fes,Master,Mathematics,4.2,91.7,4.0,15.0,20.0,16.8,15.4,16.8
+1641,Kawtar,Mansouri,24.0,Female,Al Hoceima,Bachelor,Mathematics,3.5,85.5,5.0,13.7,20.0,18.5,20.0,18.0
+1642,Hamza,El Amrani,26.0,Male,Nador,Preparatory,Biology,2.4,75.3,9.0,9.8,13.4,7.4,8.9,9.9
+1643,Kawtar,Tazi,25.0,Female,Driouch,Preparatory,Computer Science,3.1,,6.0,15.5,14.9,17.4,13.2,15.2
+1644,Meryem,Mansouri,22.0,Female,Nador,Master,Economics,3.2,84.7,5.0,15.6,16.0,17.6,20.0,17.3
+1645,Meryem,Bennani,24.0,Male,Taza,Preparatory,Computer Science,3.1,87.3,5.0,18.3,10.2,16.6,9.7,13.7
+1646,Adam,Alaoui,20.0,Female,Casablanca,Bachelor,Physics,6.2,100.0,1.0,20.0,20.0,20.0,20.0,20.0
+1647,Meryem,Bennani,22.0,Female,Nador,Bachelor,Economics,3.4,78.7,7.0,17.4,15.4,12.8,18.2,16.0
+1648,Amine,Chraibi,22.0,Male,Taza,Bachelor,Biology,3.1,90.1,2.0,15.0,18.2,13.3,17.1,15.9
+1649,Youssef,El Amrani,,Female,Driouch,Bachelor,Mathematics,0.5,97.8,2.0,9.5,8.7,,7.1,8.5
+1650,Meryem,Tazi,25.0,Male,Casablanca,Bachelor,Computer Science,2.2,86.2,6.0,14.1,16.1,17.3,13.9,15.4
+1651,Sara,Bennani,22.0,Female,Oujda,Master,Economics,3.1,100.0,0.0,13.3,13.7,14.4,12.6,13.5
+1652,Kawtar,Berrada,23.0,Female,Oujda,Master,Biology,2.5,80.5,6.0,14.8,17.4,15.1,10.6,14.5
+1653,Sara,Alaoui,19.0,Female,Nador,Bachelor,Physics,5.6,88.9,3.0,14.4,13.4,17.6,14.7,15.0
+1654,Aya,Naciri,25.0,Female,Driouch,Master,Computer Science,3.3,75.4,6.0,10.2,13.8,11.5,13.6,12.3
+1655,Omar,Tazi,22.0,Female,Taza,Bachelor,Physics,5.4,80.8,4.0,14.9,15.6,20.0,17.8,17.1
+1656,Nadia,El Amrani,22.0,Male,Al Hoceima,Bachelor,Mathematics,3.6,88.0,7.0,20.0,16.2,18.3,16.0,17.6
+1657,Lina,El Fassi,24.0,Male,Taza,Bachelor,Physics,3.6,95.2,4.0,17.5,10.1,15.8,18.5,15.5
+1658,Youssef,Zerouali,23.0,Female,Oujda,Master,Computer Science,3.4,88.8,5.0,11.0,12.0,20.0,13.9,14.2
+1659,Omar,Naciri,18.0,Male,Rabat,Master,Mathematics,3.5,100.0,5.0,17.9,20.0,18.5,20.0,
+1084,Yassine,Naciri,25.0,Male,Nador,Bachelor,Economics,4.9,73.7,10.0,20.0,18.0,20.0,18.7,19.2
+1661,Sara,Idrissi,19.0,Male,Driouch,Bachelor,Computer Science,0.5,81.0,12.0,13.8,20.0,20.0,20.0,18.4
+1662,Salma,Idrissi,24.0,Male,Fes,Bachelor,Biology,0.5,100.0,1.0,11.7,,11.5,14.4,14.1
+1663,Anas,Berrada,18.0,Female,Berkane,None,Physics,2.7,89.7,4.0,16.0,13.2,16.3,16.5,15.5
+1664,Rayan,Berrada,19.0,Female,Fes,Bachelor,Physics,3.5,76.4,6.0,14.6,20.0,19.1,14.7,17.1
+1665,Kawtar,Zerouali,23.0,Male,Taza,Bachelor,Biology,4.5,76.7,8.0,11.2,9.6,10.7,10.5,10.5
+1666,Youssef,Bennani,24.0,Male,Al Hoceima,Bachelor,Mathematics,4.2,73.7,9.0,19.8,14.3,20.0,15.7,17.4
+1667,Hamza,Amrani,22.0,Male,Berkane,Bachelor,Biology,2.9,96.2,2.0,18.6,18.5,20.0,19.8,19.2
+1668,Mehdi,Amrani,25.0,Female,Al Hoceima,Master,Mathematics,5.0,80.6,9.0,16.6,10.4,19.7,18.0,16.2
+1669,Aya,Amrani,26.0,Male,Fes,Bachelor,Mathematics,5.0,86.5,5.0,9.0,16.2,14.1,14.3,13.4
+1670,Nadia,Chraibi,19.0,Female,Rabat,Master,Physics,3.8,84.2,5.0,18.5,12.5,14.2,15.7,15.2
+1671,Anas,Amrani,26.0,Male,Oujda,Preparatory,Economics,4.9,93.8,1.0,20.0,19.0,20.0,20.0,19.8
+1672,Ilyas,Alaoui,23.0,Female,Nador,Bachelor,Mathematics,3.9,125.0,8.0,16.4,12.8,20.0,13.9,15.8
+1673,Amine,Naciri,23.0,Female,Rabat,Bachelor,Economics,2.7,72.1,8.0,14.7,10.7,12.4,14.8,13.2
+1674,Nour,El Fassi,18.0,Male,Taza,Preparatory,Computer Science,4.5,87.7,3.0,16.3,19.9,19.8,15.8,18.0
+1675,Youssef,Zerouali,23.0,Male,Berkane,Master,Economics,3.7,92.2,1.0,12.0,20.0,17.0,10.9,15.0
+1676,Rayan,Bennani,24.0,Female,Al Hoceima,Preparatory,,3.5,89.0,9.0,14.8,11.4,17.7,15.8,14.9
+1677,Omar,Zerouali,23.0,Female,Berkane,Bachelor,Physics,5.7,75.3,7.0,20.0,20.0,20.0,15.7,18.9
+1678,Hamza,El Fassi,18.0,Female,,Master,Economics,0.5,93.1,0.0,13.2,11.7,15.9,14.9,13.9
+1679,Omar,Bennani,22.0,Female,Rabat,Preparatory,Economics,1.4,76.1,6.0,8.2,16.4,11.2,12.8,12.1
+1680,Hiba,El Fassi,26.0,Male,Al Hoceima,Bachelor,Biology,1.7,78.7,6.0,8.8,9.8,9.5,7.1,8.8
+1681,Adam,Alaoui,24.0,Female,Al Hoceima,Preparatory,Mathematics,3.0,73.7,9.0,6.6,8.4,11.7,15.4,10.5
+1682,Youssef,Alaoui,19.0,Female,Fes,Master,Physics,3.1,100.0,2.0,20.0,17.1,16.7,13.2,16.8
+1683,Ilyas,El Fassi,26.0,Male,Nador,Preparatory,Physics,1.2,92.6,4.0,9.3,7.5,10.5,11.2,9.6
+1684,Adam,Naciri,26.0,Male,Nador,Bachelor,Mathematics,2.0,92.3,2.0,10.8,17.9,13.9,20.0,15.6
+1685,Anas,Bennani,19.0,Female,Rabat,Bachelor,Biology,2.2,100.0,2.0,13.4,16.7,17.8,18.5,16.6
+1686,Sara,Berrada,25.0,Male,Taza,Bachelor,Physics,7.2,100.0,0.0,12.6,19.3,19.7,17.2,17.2
+1687,Salma,Idrissi,21.0,Male,Oujda,Preparatory,Physics,6.2,64.5,9.0,12.0,6.8,16.0,11.2,11.5
+1688,Mehdi,El Fassi,23.0,Male,Rabat,Bachelor,Computer Science,2.9,76.1,5.0,16.3,13.6,11.3,9.4,12.6
+1689,Hamza,Alaoui,22.0,Female,Al Hoceima,Bachelor,Physics,3.0,77.6,4.0,20.0,20.0,20.0,14.3,18.6
+1690,Ilyas,Chraibi,25.0,Male,Nador,Preparatory,Economics,1.8,74.8,9.0,17.4,19.6,16.0,13.4,16.6
+1691,Nour,Tazi,26.0,Male,Casablanca,Bachelor,Physics,0.6,72.1,9.0,12.5,7.2,13.3,10.4,10.8
+1692,Salma,Zerouali,25.0,Male,Driouch,Master,Economics,3.3,81.4,8.0,13.9,14.1,15.0,14.0,14.2
+1693,Sara,Berrada,26.0,Male,Driouch,Bachelor,Computer Science,2.0,70.4,8.0,8.2,7.0,10.2,10.3,8.9
+1694,Kawtar,Tazi,26.0,Female,Rabat,Master,Computer Science,3.4,89.0,5.0,17.4,17.4,16.8,13.8,16.3
+1695,Mehdi,Alaoui,,Male,Berkane,Bachelor,,1.1,85.6,1.0,,11.5,14.9,6.8,10.9
+1696,Nour,Zerouali,20.0,Male,Oujda,Master,Mathematics,2.4,90.8,5.0,20.0,12.9,17.1,13.1,15.8
+1697,Sara,Amrani,24.0,Male,Al Hoceima,Master,Biology,3.7,91.1,4.0,20.0,16.8,17.2,16.2,17.6
+1698,Aya,Idrissi,23.0,Male,Driouch,Bachelor,Biology,4.0,92.2,4.0,5.9,2.4,12.6,9.6,7.6
+1699,Imane,Tazi,18.0,Female,Oujda,Bachelor,Physics,4.1,80.5,7.0,11.9,10.3,14.5,19.4,14.0
+1700,Ilyas,Amrani,18.0,Male,Rabat,Bachelor,Physics,1.5,100.0,0.0,-4.0,16.9,17.1,17.5,16.6
+1701,Mehdi,Berrada,22.0,Male,Oujda,Master,Mathematics,4.8,87.8,1.0,17.0,19.7,18.8,12.0,16.9
+1702,Imane,El Amrani,23.0,Male,Rabat,Bachelor,Physics,2.3,62.7,9.0,8.6,2.9,8.5,10.1,7.5
+1703,Kawtar,El Amrani,19.0,Male,Nador,Bachelor,Economics,4.4,73.0,9.0,20.0,20.0,20.0,20.0,20.0
+1704,Salma,Mansouri,19.0,Male,Taza,Bachelor,Economics,3.5,64.1,11.0,11.5,,15.5,13.8,-5.0
+1705,Aya,El Amrani,19.0,Female,Driouch,Master,Biology,1.4,85.2,2.0,14.2,9.3,15.9,9.8,12.3
+1706,Adam,Bennani,23.0,Male,Al Hoceima,Master,Physics,3.0,83.5,3.0,17.2,16.3,14.9,20.0,17.1
+1707,Ilyas,Bennani,18.0,Male,Taza,Bachelor,Mathematics,4.0,79.4,5.0,14.5,14.7,17.0,11.1,14.3
+1708,Yassine,Zerouali,23.0,Female,Al Hoceima,Preparatory,Computer Science,4.4,100.0,0.0,15.2,20.0,13.6,17.1,16.5
+1709,Omar,Amrani,22.0,Female,Berkane,Master,Economics,3.3,91.6,0.0,18.6,20.0,20.0,20.0,19.6
+1710,Yassine,Zerouali,22.0,Female,Taza,Preparatory,Biology,5.8,93.7,0.0,20.0,20.0,20.0,20.0,20.0
+1711,Rayan,Berrada,24.0,Female,Casablanca,Master,Physics,5.0,73.8,6.0,20.0,20.0,17.1,20.0,19.3
+1712,Salma,Tazi,22.0,Male,Oujda,Bachelor,Biology,3.1,73.0,8.0,16.6,11.8,19.0,17.6,16.2
+1713,Rayan,Tazi,24.0,Female,Al Hoceima,Preparatory,Mathematics,4.6,85.4,2.0,15.2,13.1,12.3,12.0,13.2
+1714,Anas,El Fassi,24.0,Male,Rabat,Master,Computer Science,6.4,87.1,4.0,20.0,20.0,20.0,20.0,20.0
+1715,Adam,Alaoui,26.0,Female,Rabat,Master,Economics,6.4,62.7,12.0,17.8,15.0,19.3,13.4,16.4
+1716,Mehdi,Chraibi,25.0,Female,Berkane,Bachelor,Computer Science,1.7,82.8,3.0,13.8,16.2,24.0,14.2,14.3
+1717,Adam,Alaoui,22.0,Male,Casablanca,Bachelor,Computer Science,2.1,85.2,4.0,5.9,10.5,9.2,4.7,7.6
+1718,Sara,Berrada,22.0,Female,Casablanca,Master,Economics,5.7,82.4,7.0,10.6,9.9,10.5,8.8,10.0
+1719,Nour,Berrada,20.0,Male,Berkane,Bachelor,Physics,1.9,75.2,6.0,13.1,14.1,16.4,13.8,14.3
+1720,Aya,Mansouri,23.0,Male,Fes,Master,Economics,1.5,78.5,5.0,10.8,14.6,13.0,11.3,12.4
+1721,Sara,Amrani,19.0,Female,Nador,Bachelor,Economics,2.8,82.9,8.0,7.5,6.2,11.2,3.2,7.0
+1722,Amine,Mansouri,26.0,Female,Driouch,Master,Mathematics,4.1,86.1,4.0,15.2,17.9,19.6,19.1,18.0
+1723,Nour,Tazi,25.0,Male,Oujda,Bachelor,Economics,3.3,92.3,5.0,18.2,20.0,20.0,18.6,19.2
+1724,Nadia,El Fassi,19.0,Male,Fes,Bachelor,Physics,2.5,98.0,2.0,14.3,18.2,18.0,20.0,17.6
+1725,Meryem,El Fassi,25.0,Female,Taza,Bachelor,Physics,2.5,81.5,5.0,12.5,8.2,11.9,11.9,11.1
+1726,Salma,Bennani,19.0,Male,Taza,Preparatory,Economics,2.4,79.5,7.0,9.9,17.8,17.5,10.0,13.8
+1727,Nour,Zerouali,24.0,Female,Rabat,Master,Mathematics,2.2,90.3,4.0,13.8,14.0,18.9,16.5,15.8
+1728,Sara,Zerouali,18.0,Female,Al Hoceima,Preparatory,Physics,6.9,92.3,5.0,20.0,20.0,20.0,20.0,20.0
+1729,Salma,El Amrani,22.0,Male,Oujda,Master,Physics,,79.8,5.0,11.2,12.6,15.4,18.6,14.4
+1730,Imane,Bennani,23.0,Female,Oujda,Master,Computer Science,4.8,94.5,2.0,18.3,15.5,17.4,17.3,17.1
+1731,Adam,Bennani,24.0,Female,Oujda,Master,Mathematics,2.8,96.8,2.0,17.5,19.3,13.8,15.2,16.4
+1732,Ilyas,Chraibi,21.0,Male,Al Hoceima,Preparatory,Computer Science,3.2,100.0,2.0,15.7,20.0,18.3,18.9,18.2
+1733,Hamza,Alaoui,26.0,Male,Nador,Preparatory,Computer Science,2.4,100.0,0.0,13.0,14.8,13.9,10.9,13.2
+1734,Hiba,Bennani,24.0,Female,Nador,Master,Physics,0.5,74.6,9.0,12.0,12.9,9.2,6.5,10.1
+1735,Aya,Chraibi,19.0,Male,Oujda,Bachelor,Biology,1.4,85.2,6.0,14.7,15.6,13.7,17.8,15.4
+1736,Youssef,Bennani,24.0,Male,Rabat,Master,Biology,0.8,85.1,2.0,13.3,15.2,12.3,11.7,13.1
+1737,Salma,Alaoui,24.0,Female,Fes,Bachelor,Economics,0.5,83.8,,15.7,10.7,12.6,9.2,12.0
+1738,Ilyas,Alaoui,21.0,Female,Al Hoceima,Bachelor,Physics,1.7,77.2,11.0,19.6,20.0,18.0,20.0,19.4
+1739,Hamza,Mansouri,24.0,Male,Oujda,Master,Mathematics,5.5,67.2,11.0,17.3,13.7,14.5,17.5,15.8
+1740,Anas,Idrissi,26.0,Female,Driouch,Preparatory,Mathematics,3.4,86.1,7.0,20.0,20.0,20.0,15.7,18.9
+1741,Omar,Berrada,25.0,Male,Taza,Bachelor,Economics,5.4,75.8,7.0,13.7,17.7,19.3,16.7,16.8
+1742,Nadia,Chraibi,24.0,Female,Nador,Bachelor,Biology,4.1,86.0,1.0,20.0,20.0,20.0,20.0,20.0
+1743,Lina,El Amrani,23.0,Male,Al Hoceima,Preparatory,Biology,4.7,75.5,3.0,13.9,15.2,13.3,18.6,15.3
+1744,Adam,El Fassi,20.0,Male,Casablanca,Bachelor,Mathematics,2.1,71.8,9.0,13.5,11.0,9.8,13.8,12.0
+1745,Amine,Tazi,25.0,Female,Oujda,Bachelor,Physics,4.3,87.8,3.0,18.5,16.6,18.6,16.2,17.5
+1746,Youssef,Mansouri,21.0,Male,Casablanca,Master,Physics,4.6,86.8,2.0,17.9,17.7,15.5,19.6,17.7
+1747,Ilyas,Chraibi,22.0,Male,Taza,Preparatory,Computer Science,2.6,92.0,3.0,19.2,20.0,20.0,15.5,18.7
+1748,Kawtar,Mansouri,20.0,Male,Driouch,Master,Computer Science,4.3,100.0,2.0,15.9,13.0,13.6,12.9,13.8
+1749,Imane,El Amrani,20.0,Female,Al Hoceima,Master,Computer Science,4.3,88.3,1.0,18.1,18.5,20.0,19.2,19.0
+1750,Ilyas,Bennani,19.0,Female,Taza,Bachelor,Economics,2.7,90.8,2.0,19.9,17.7,17.7,19.2,18.6
+1751,Nour,El Fassi,26.0,Male,Berkane,Bachelor,Mathematics,1.8,72.1,11.0,10.5,17.1,17.8,14.2,14.9
+1752,Nour,Alaoui,19.0,Male,Casablanca,Master,Economics,1.7,69.6,6.0,8.2,9.3,7.7,10.4,8.9
+1753,Lina,Tazi,18.0,Female,Rabat,Preparatory,Mathematics,3.6,100.0,3.0,20.0,20.0,19.1,20.0,19.8
+1754,Hiba,Chraibi,26.0,Female,Oujda,Bachelor,Economics,4.0,73.9,7.0,17.2,18.3,20.0,18.2,18.4
+1755,Mehdi,Naciri,22.0,Female,Rabat,Bachelor,Computer Science,2.3,72.5,9.0,14.2,14.1,18.4,13.9,15.2
+1756,Lina,Chraibi,21.0,Male,Fes,Bachelor,Mathematics,3.5,84.5,7.0,13.5,15.2,20.0,14.4,15.8
+1757,Salma,Zerouali,24.0,Male,Berkane,Bachelor,Mathematics,4.4,83.9,7.0,17.7,13.0,17.8,17.7,16.6
+1758,Anas,El Fassi,21.0,Male,Driouch,Bachelor,Physics,4.4,74.2,9.0,13.8,12.5,20.0,16.9,15.8
+1759,Aya,Tazi,19.0,Female,Unknown,Bachelor,Physics,5.8,81.3,3.0,19.2,18.1,19.8,20.0,19.3
+1760,Salma,El Amrani,24.0,Female,Oujda,Master,,5.4,99.8,3.0,20.0,20.0,20.0,14.6,18.6
+1761,Mehdi,Mansouri,19.0,Female,Rabat,Bachelor,Economics,2.0,75.3,5.0,8.8,10.4,9.1,7.3,8.9
+1762,Imane,Naciri,22.0,Male,Casablanca,Master,Biology,6.0,68.3,9.0,16.6,13.2,,15.9,15.5
+1763,Rayan,Berrada,26.0,Female,Al Hoceima,Master,Computer Science,2.7,96.3,2.0,14.7,28.0,7.8,17.3,14.0
+1764,Meryem,Alaoui,26.0,Female,Berkane,Preparatory,Computer Science,5.1,90.9,4.0,20.0,20.0,16.2,18.6,18.7
+1765,Yassine,Alaoui,21.0,Female,Berkane,Preparatory,Biology,3.6,77.6,7.0,,18.7,16.8,13.6,16.1
+1766,Mehdi,Chraibi,25.0,Female,Al Hoceima,Bachelor,Economics,2.9,66.0,8.0,20.0,11.6,11.8,14.9,14.6
+1767,Anas,Chraibi,,Male,Taza,Bachelor,Biology,0.8,76.1,4.0,15.5,11.3,14.7,9.2,12.7
+1768,Omar,Bennani,22.0,Male,Fes,Master,Economics,3.2,84.3,7.0,13.8,18.5,16.0,17.2,16.4
+1769,Sara,Alaoui,19.0,Male,Taza,Bachelor,Economics,1.2,99.0,2.0,14.9,17.8,16.7,17.7,16.8
+1770,Mehdi,Chraibi,21.0,Male,Taza,Bachelor,Computer Science,5.0,72.6,10.0,15.5,15.0,14.2,13.6,14.6
+1771,Meryem,Idrissi,23.0,Female,Fes,Bachelor,Physics,5.8,84.0,5.0,20.0,19.0,16.5,16.3,18.0
+1772,Meryem,Tazi,26.0,Female,Driouch,Preparatory,Mathematics,2.3,93.1,0.0,19.7,18.4,13.9,13.7,16.4
+1773,Yassine,Berrada,18.0,Female,Driouch,Bachelor,Biology,4.0,56.4,14.0,13.1,7.7,10.0,13.6,11.1
+1774,Meryem,Mansouri,24.0,Male,Driouch,Master,Computer Science,2.4,97.4,1.0,14.1,12.8,13.2,11.5,12.9
+1775,Lina,Mansouri,25.0,Male,Fes,Bachelor,Computer Science,2.6,70.8,9.0,13.0,19.0,16.2,16.7,16.2
+1776,Rayan,Alaoui,26.0,,Casablanca,Master,Physics,4.7,89.0,2.0,13.2,,16.8,13.9,13.1
+1777,Imane,Bennani,21.0,Male,Taza,Bachelor,,3.4,88.0,7.0,15.2,18.4,17.4,16.0,16.8
+1778,Yassine,El Fassi,19.0,Male,Rabat,Preparatory,Biology,6.1,98.0,0.0,19.5,19.9,20.0,20.0,19.8
+1779,Salma,Chraibi,20.0,Female,Driouch,Master,Physics,2.8,91.6,2.0,14.2,10.6,11.9,14.5,12.8
+1780,Youssef,Bennani,25.0,Male,Rabat,Bachelor,Physics,5.0,56.5,12.0,17.9,,17.6,11.6,15.5
+1781,Amine,Bennani,25.0,Male,Driouch,Bachelor,Mathematics,3.6,75.6,5.0,20.0,19.5,20.0,18.8,19.6
+1782,Meryem,Mansouri,23.0,Female,Driouch,Preparatory,Biology,4.7,86.7,5.0,16.7,,19.0,15.3,16.4
+1783,Rayan,Tazi,19.0,Female,Nador,Master,Computer Science,2.8,82.7,9.0,18.0,14.7,16.4,17.1,16.6
+1784,Adam,Bennani,19.0,Male,Berkane,Bachelor,Computer Science,3.4,90.7,2.0,11.0,13.6,15.6,13.6,13.4
+1785,Ilyas,Chraibi,22.0,Male,Rabat,Bachelor,Physics,3.3,94.5,3.0,13.8,10.6,15.9,14.9,13.8
+1786,Mehdi,Alaoui,23.0,Male,Nador,Bachelor,Mathematics,2.2,92.3,0.0,7.9,13.0,11.2,15.9,12.0
+1787,Hiba,El Amrani,18.0,Female,Berkane,Bachelor,Physics,4.5,82.4,5.0,12.3,20.0,19.6,13.5,16.4
+1788,Nour,Mansouri,24.0,Male,Rabat,Bachelor,Biology,4.5,62.8,10.0,20.0,18.5,20.0,17.6,19.0
+1789,Imane,El Amrani,22.0,Male,Casablanca,Bachelor,Mathematics,4.4,79.5,4.0,13.7,15.0,-8.0,17.7,16.0
+1790,Salma,Alaoui,18.0,Female,Driouch,Bachelor,Biology,5.8,90.0,6.0,16.9,15.9,16.9,16.3,16.5
+1791,Kawtar,Zerouali,18.0,Male,Driouch,Preparatory,Mathematics,5.7,71.9,7.0,17.1,,16.7,15.8,14.4
+1792,Yassine,El Amrani,22.0,Female,Taza,Master,Mathematics,2.9,92.6,2.0,14.3,17.5,13.2,20.0,16.2
+1793,Kawtar,El Fassi,24.0,Female,Rabat,Preparatory,Computer Science,4.1,95.9,1.0,20.0,20.0,20.0,20.0,20.0
+1794,Omar,Naciri,25.0,Male,Taza,Master,Economics,2.6,86.5,1.0,13.6,14.9,13.6,18.9,15.2
+1795,Kawtar,Zerouali,21.0,Female,Oujda,Master,Biology,3.5,48.2,,7.8,12.1,11.8,11.5,10.8
+1796,Adam,Naciri,20.0,Male,Driouch,Bachelor,Biology,2.6,69.7,10.0,15.8,17.8,20.0,12.4,16.5
+1797,Adam,Idrissi,26.0,Male,Berkane,Master,Computer Science,5.9,100.0,0.0,17.0,20.0,18.4,17.2,18.2
+1798,Sara,Amrani,22.0,Male,Rabat,Bachelor,Economics,4.0,78.4,5.0,13.4,17.4,13.5,16.7,15.2
+1799,Hamza,Alaoui,20.0,Male,Oujda,Master,Computer Science,3.2,61.2,10.0,16.0,4.6,14.6,12.4,11.9
+1490,Aya,El Amrani,23.0,Male,Fes,Bachelor,Physics,3.1,82.2,8.0,9.8,11.5,11.5,10.4,10.8
+1801,Imane,El Amrani,18.0,Male,Oujda,Preparatory,Economics,0.5,85.2,6.0,5.3,12.1,4.1,3.7,6.3
+1802,Youssef,El Fassi,20.0,Male,Al Hoceima,Bachelor,Computer Science,0.5,98.3,0.0,11.8,16.1,18.1,13.1,14.8
+1803,Adam,Amrani,22.0,Male,Fes,Master,Computer Science,4.7,88.3,7.0,17.8,12.1,16.5,15.0,15.4
+1804,Hamza,Naciri,26.0,Female,Oujda,Bachelor,Computer Science,3.6,90.5,2.0,,15.3,11.5,16.7,14.7
+1805,Rayan,Zerouali,24.0,Female,Al Hoceima,Bachelor,Economics,3.9,89.4,6.0,20.0,16.8,20.0,20.0,19.2
+1806,Amine,Bennani,25.0,Female,Fes,Bachelor,Economics,1.5,93.4,0.0,8.7,14.8,10.9,7.9,10.6
+1807,Ilyas,Naciri,22.0,Male,Fes,Bachelor,Computer Science,3.5,100.0,3.0,12.1,11.1,18.5,16.4,14.5
+1808,Meryem,Mansouri,18.0,??,Nador,Master,Physics,6.5,96.7,1.0,20.0,19.3,18.5,17.0,18.7
+1809,Adam,Tazi,21.0,Male,Oujda,Bachelor,Economics,4.7,66.0,7.0,20.0,14.4,20.0,18.5,18.2
+1810,Hamza,Bennani,26.0,Female,Casablanca,Bachelor,Mathematics,3.8,90.4,3.0,15.8,12.9,19.6,14.0,15.6
+1811,Salma,Bennani,18.0,Female,Taza,Preparatory,Economics,2.8,98.7,2.0,8.3,15.0,9.3,15.5,
+1812,Yassine,Amrani,25.0,Female,Fes,Master,Mathematics,2.9,99.4,0.0,13.5,13.0,13.0,11.3,12.7
+1813,Nadia,Berrada,24.0,Male,Al Hoceima,Bachelor,Mathematics,0.5,79.9,7.0,20.0,13.1,16.5,15.4,16.2
+1814,Omar,Chraibi,20.0,Male,Driouch,Master,Mathematics,3.9,99.0,0.0,16.8,13.1,15.3,18.5,15.9
+1815,Sara,Zerouali,25.0,Female,Driouch,Master,Mathematics,4.8,96.1,3.0,20.0,13.0,20.0,15.8,17.2
+1816,Omar,Tazi,25.0,Male,Casablanca,Master,Physics,1.1,100.0,2.0,10.3,8.4,12.4,11.9,10.8
+1817,Youssef,El Amrani,18.0,Female,Nador,Master,Mathematics,2.5,76.0,7.0,11.6,12.0,11.9,10.8,11.6
+1818,Imane,Tazi,18.0,Male,Taza,Preparatory,Mathematics,1.8,78.9,5.0,19.0,20.0,18.4,15.9,18.3
+1819,Youssef,El Amrani,23.0,,Casablanca,Bachelor,Economics,2.1,81.3,6.0,13.7,11.1,13.7,11.3,12.4
+1820,Nour,El Amrani,26.0,Female,Berkane,Master,Mathematics,3.6,79.1,7.0,11.9,18.5,15.0,17.4,15.7
+1821,Yassine,Naciri,18.0,Male,Berkane,Bachelor,Economics,0.5,74.3,12.0,12.0,11.9,13.4,,12.4
+1822,Salma,Idrissi,23.0,Male,Taza,Preparatory,Computer Science,4.4,51.8,15.0,15.3,12.1,12.3,14.6,13.6
+1823,Lina,Mansouri,19.0,Male,Nador,Bachelor,Computer Science,4.6,79.8,8.0,17.7,11.4,15.2,15.7,15.0
+1824,Imane,Mansouri,23.0,Female,Nador,Bachelor,Biology,3.1,89.4,10.0,18.7,17.9,15.6,10.5,15.7
+1825,Aya,El Fassi,23.0,Female,Berkane,Preparatory,Physics,0.5,79.1,7.0,15.7,17.5,10.9,12.8,14.2
+1826,Nadia,El Fassi,18.0,Female,Al Hoceima,Master,Economics,2.0,100.0,2.0,15.1,9.4,16.3,10.2,12.8
+1827,Salma,El Amrani,24.0,Female,Oujda,Bachelor,Economics,5.3,85.2,6.0,20.0,20.0,19.8,20.0,20.0
+1828,Mehdi,El Fassi,26.0,Male,Rabat,Bachelor,Computer Science,0.5,100.0,0.0,16.4,16.9,12.1,11.4,14.2
+1829,Nadia,Naciri,25.0,Male,Driouch,Bachelor,Biology,3.0,88.1,3.0,,3.7,8.2,8.1,7.4
+1830,Hamza,El Amrani,18.0,Male,Rabat,Preparatory,Physics,1.7,94.9,1.0,11.9,16.0,13.1,10.2,12.8
+1831,Lina,El Amrani,20.0,Female,Berkane,Bachelor,Biology,4.7,88.4,5.0,14.4,20.0,20.0,17.4,18.0
+1832,Nour,Mansouri,20.0,Male,Casablanca,Bachelor,Physics,2.5,100.0,1.0,16.0,15.0,15.6,17.7,16.1
+1833,Aya,Zerouali,22.0,Male,Driouch,Master,Physics,4.1,85.7,5.0,16.2,18.3,17.9,14.1,16.6
+1834,Rayan,Idrissi,19.0,Male,Casablanca,Bachelor,Economics,4.3,91.0,5.0,16.3,20.0,16.0,14.4,16.7
+1835,Imane,Naciri,25.0,Male,Casablanca,Bachelor,Computer Science,6.3,89.4,5.0,20.0,20.0,19.5,20.0,19.9
+1836,Rayan,El Amrani,24.0,Male,Driouch,Preparatory,Economics,3.2,81.5,5.0,18.3,16.2,14.3,17.9,16.7
+1837,Ilyas,El Fassi,25.0,Female,Rabat,Bachelor,Biology,4.1,89.9,2.0,18.0,13.1,15.0,6.9,13.2
+1838,Rayan,Zerouali,19.0,Female,Oujda,Preparatory,Economics,1.3,100.0,3.0,5.6,7.7,9.0,16.9,9.8
+1839,Mehdi,Tazi,18.0,Male,Taza,Master,Computer Science,5.3,81.8,7.0,20.0,20.0,20.0,20.0,20.0
+1840,Omar,El Fassi,26.0,Female,Driouch,Bachelor,Economics,2.4,90.0,0.0,13.8,7.9,6.7,14.3,10.7
+1841,Hamza,Bennani,20.0,Female,Al Hoceima,Master,Computer Science,2.7,100.0,0.0,,14.4,13.2,14.7,13.4
+1842,Amine,El Fassi,23.0,Male,Al Hoceima,Master,Computer Science,3.5,98.7,2.0,10.0,11.9,15.9,5.7,10.9
+1843,Mehdi,Chraibi,26.0,Female,Casablanca,Master,Mathematics,1.2,85.1,6.0,10.6,11.1,15.4,14.8,13.0
+1844,Youssef,Zerouali,18.0,Male,Al Hoceima,Master,Mathematics,3.8,56.4,14.0,11.7,12.5,15.6,9.9,12.4
+1845,Ilyas,El Amrani,18.0,Female,Al Hoceima,Bachelor,Computer Science,5.0,91.2,4.0,20.0,20.0,20.0,17.9,19.5
+1846,Salma,Idrissi,18.0,Female,Rabat,Bachelor,Computer Science,3.9,58.4,13.0,20.0,17.1,19.8,16.7,18.4
+1328,Salma,Naciri,18.0,Female,Berkane,Preparatory,Computer Science,3.0,85.5,5.0,12.9,12.6,17.0,14.7,14.3
+1848,Nadia,Zerouali,18.0,Female,Oujda,Bachelor,Physics,3.3,87.0,3.0,17.9,19.7,14.9,14.2,16.7
+1849,Adam,El Amrani,25.0,Female,Casablanca,Bachelor,Computer Science,4.6,97.0,1.0,13.6,12.9,15.7,14.9,14.3
+1850,Salma,Mansouri,23.0,Female,Oujda,Master,Physics,0.7,74.2,7.0,17.3,20.0,,,16.8
+1851,Rayan,Amrani,26.0,Male,Oujda,Bachelor,Economics,1.9,66.4,9.0,10.0,9.5,15.8,16.2,12.9
+1852,Nour,Chraibi,25.0,Female,Casablanca,Master,Economics,4.8,88.1,0.0,20.0,20.0,20.0,20.0,20.0
+1853,Hiba,Tazi,26.0,Female,Oujda,Preparatory,Mathematics,3.9,84.6,4.0,20.0,13.2,20.0,20.0,18.3
+1854,Nour,El Amrani,,Male,Oujda,Preparatory,Computer Science,4.1,79.1,6.0,20.0,12.4,17.7,20.0,17.5
+1855,Sara,Berrada,20.0,Female,N/A,Bachelor,Biology,6.3,86.0,4.0,13.7,10.8,20.0,16.1,15.2
+1856,Amine,Alaoui,25.0,Female,Fes,Bachelor,Economics,4.2,100.0,1.0,19.2,18.3,20.0,,19.4
+1857,Amine,Bennani,20.0,Female,Nador,Preparatory,Biology,4.5,95.0,3.0,17.8,11.5,13.9,15.3,14.6
+1858,Youssef,Tazi,18.0,Female,Driouch,Bachelor,Mathematics,7.6,97.6,0.0,20.0,20.0,20.0,16.0,19.0
+1859,Yassine,Bennani,24.0,Male,Berkane,Master,Computer Science,3.2,95.1,0.0,17.4,14.7,12.9,19.4,16.1
+1860,Lina,Alaoui,25.0,Male,Berkane,Master,Mathematics,2.3,100.0,0.0,9.1,7.9,6.5,12.3,9.0
+1861,Yassine,Mansouri,26.0,Female,Oujda,Bachelor,Mathematics,4.1,82.7,7.0,19.5,16.5,20.0,18.9,18.7
+1862,Imane,Alaoui,26.0,Male,Rabat,Bachelor,Economics,14.0,60.3,14.0,15.0,16.6,15.1,10.8,14.4
+1863,Nadia,Bennani,19.0,Female,Taza,Master,Economics,2.7,82.7,7.0,7.7,10.3,13.7,10.9,10.6
+1864,Anas,Chraibi,24.0,Female,Al Hoceima,Bachelor,Computer Science,2.0,94.7,0.0,12.0,9.2,14.3,6.4,10.5
+1865,Youssef,Zerouali,25.0,Female,Nador,Preparatory,Physics,7.0,73.4,7.0,18.4,20.0,16.4,20.0,18.7
+1866,Kawtar,Mansouri,24.0,Female,Rabat,Master,Mathematics,4.0,82.9,6.0,10.3,14.3,17.1,8.1,12.5
+1867,Anas,Alaoui,25.0,Female,Al Hoceima,Bachelor,Economics,2.4,76.7,7.0,10.7,6.4,7.1,8.1,8.1
+1868,Anas,El Amrani,25.0,Female,Taza,Master,Mathematics,4.9,100.0,2.0,20.0,20.0,20.0,16.1,19.0
+1869,Omar,Mansouri,22.0,Male,Rabat,Bachelor,Physics,3.3,94.0,1.0,16.7,16.8,19.1,12.2,16.2
+1870,Nadia,Mansouri,18.0,Female,Driouch,Bachelor,Economics,3.1,92.8,3.0,13.1,15.6,18.6,15.3,15.6
+1871,Hiba,Idrissi,22.0,Female,Fes,Preparatory,Mathematics,4.3,92.5,4.0,14.1,10.9,13.9,12.3,12.8
+1872,Kawtar,Zerouali,19.0,Female,Al Hoceima,Master,Computer Science,1.6,84.6,7.0,15.5,19.3,8.8,15.7,14.8
+1873,Nadia,Amrani,19.0,Female,Taza,Master,Economics,4.0,87.4,3.0,9.8,10.1,12.8,7.8,10.1
+1874,Mehdi,Mansouri,19.0,Female,Fes,Preparatory,Biology,6.4,70.8,8.0,15.3,20.0,16.6,12.9,16.2
+1875,Yassine,Mansouri,24.0,Female,Al Hoceima,Master,Physics,4.2,58.8,6.0,15.0,12.2,11.1,5.2,10.9
+1876,Kawtar,Naciri,22.0,Female,Taza,Bachelor,Biology,2.9,86.8,3.0,12.1,19.3,18.0,9.9,14.8
+1877,Nour,Bennani,22.0,Female,Oujda,Bachelor,Computer Science,2.7,88.9,3.0,13.2,15.6,13.3,19.1,15.3
+1878,Nadia,Mansouri,24.0,Female,Rabat,Bachelor,Biology,2.9,99.5,0.0,12.8,17.3,11.4,20.0,15.4
+1879,Meryem,Zerouali,22.0,Female,Rabat,Bachelor,Biology,3.1,100.0,1.0,20.0,18.3,20.0,20.0,19.6
+1880,Aya,El Amrani,23.0,Female,Berkane,Master,Mathematics,2.9,100.0,1.0,14.9,19.3,15.6,13.5,15.8
+1881,Salma,Alaoui,18.0,Female,Rabat,Master,Computer Science,4.9,73.0,3.0,17.7,20.0,17.2,16.4,17.8
+1882,Anas,Idrissi,25.0,Male,Nador,Bachelor,Economics,0.9,80.8,6.0,15.5,9.9,10.4,13.5,12.3
+1883,Salma,Berrada,22.0,Male,Berkane,Master,Biology,4.8,90.8,1.0,14.6,15.5,19.2,13.8,15.8
+1884,Aya,Zerouali,19.0,Female,Casablanca,Preparatory,Computer Science,2.9,100.0,2.0,9.7,7.4,9.7,9.8,9.2
+1885,Omar,Tazi,25.0,Female,Fes,Preparatory,Economics,4.1,100.0,0.0,20.0,18.3,20.0,19.3,19.4
+1886,Anas,Chraibi,24.0,Female,Fes,Bachelor,Biology,1.8,98.4,1.0,13.6,20.0,14.7,13.1,15.4
+1887,Adam,Zerouali,18.0,Male,Fes,Preparatory,Computer Science,5.5,80.3,5.0,20.0,14.0,18.9,15.3,17.0
+1888,Sara,Naciri,19.0,Male,Oujda,Preparatory,Physics,5.4,74.4,8.0,16.7,13.9,20.0,17.7,17.1
+1889,Adam,Mansouri,18.0,Male,Al Hoceima,Bachelor,Computer Science,4.9,94.5,3.0,20.0,20.0,20.0,16.3,19.1
+1890,Rayan,Zerouali,20.0,Female,Berkane,Bachelor,,1.2,71.8,8.0,9.3,9.3,9.8,8.8,9.3
+1891,Adam,Mansouri,18.0,Female,Casablanca,Bachelor,Physics,4.7,82.1,2.0,15.7,20.0,17.2,13.4,16.6
+1892,Amine,El Amrani,24.0,Female,Al Hoceima,Master,Mathematics,4.1,83.6,2.0,12.5,11.4,10.2,13.1,11.8
+1893,Yassine,Mansouri,22.0,Male,Berkane,Master,Computer Science,1.1,100.0,0.0,16.3,18.2,16.5,20.0,17.8
+1894,Imane,Berrada,26.0,Male,Fes,Master,Biology,3.5,80.7,6.0,17.6,15.5,17.8,16.9,17.0
+1895,Adam,Berrada,24.0,Female,Nador,Master,Mathematics,4.0,55.7,11.0,10.6,8.8,7.4,11.3,9.5
+1896,Adam,Chraibi,23.0,Male,Fes,Bachelor,Biology,4.3,91.1,4.0,12.2,6.9,10.5,6.5,9.0
+1897,Amine,Berrada,22.0,Female,Driouch,Bachelor,Computer Science,3.8,76.6,6.0,14.0,16.9,11.1,13.3,13.8
+1898,Meryem,Alaoui,18.0,Female,Nador,Preparatory,Physics,3.9,85.5,3.0,13.8,15.4,12.0,14.5,13.9
+1899,Yassine,Zerouali,18.0,Female,Rabat,Preparatory,Economics,5.7,84.0,4.0,16.7,14.0,14.4,20.0,16.3
+1900,Nour,El Fassi,23.0,Male,Al Hoceima,Master,Physics,5.3,81.7,6.0,20.0,20.0,20.0,16.5,19.1
+1901,Youssef,Mansouri,18.0,Female,Nador,Bachelor,Physics,0.5,94.5,,11.1,10.1,11.6,12.4,11.3
+1902,Anas,Naciri,18.0,Male,Al Hoceima,Bachelor,Economics,3.0,66.6,13.0,13.4,17.3,16.1,19.7,16.6
+1903,Hiba,Chraibi,19.0,Male,Casablanca,Bachelor,Computer Science,3.3,78.8,5.0,13.7,9.2,12.5,10.2,11.4
+1904,Mehdi,Chraibi,25.0,Female,Taza,Bachelor,Biology,0.9,93.2,3.0,18.2,15.9,17.8,13.7,16.4
+1905,Ilyas,Naciri,22.0,Male,Al Hoceima,Bachelor,Economics,3.6,77.6,7.0,16.8,20.0,14.3,15.0,16.5
+1906,Yassine,Berrada,24.0,Female,Berkane,Preparatory,Economics,5.4,65.7,10.0,12.8,20.0,18.4,16.5,16.9
+1907,Anas,Naciri,21.0,Male,Rabat,Master,Physics,1.9,93.0,2.0,25.0,10.8,16.6,20.0,15.5
+1908,Amine,Mansouri,19.0,Female,Rabat,Bachelor,Mathematics,4.0,98.5,0.0,9.5,10.3,9.3,13.3,10.6
+1909,Adam,El Amrani,21.0,Female,Fes,Bachelor,Physics,2.1,84.5,4.0,17.2,19.2,18.5,20.0,18.7
+1910,Ilyas,Bennani,18.0,Male,Casablanca,Bachelor,Economics,2.5,61.5,8.0,17.4,13.2,11.2,12.3,13.5
+1911,Rayan,Amrani,24.0,Male,Casablanca,Master,Biology,5.7,93.5,0.0,18.4,17.7,20.0,19.5,18.9
+1912,Omar,Amrani,19.0,Female,Casablanca,Master,Biology,2.7,65.1,8.0,6.2,11.4,9.3,9.6,9.1
+1913,Sara,Zerouali,21.0,Male,Fes,Bachelor,Computer Science,4.2,88.7,2.0,11.6,13.6,15.4,9.9,12.6
+1914,Meryem,Bennani,26.0,Female,Al Hoceima,Preparatory,Computer Science,0.7,74.4,9.0,8.7,13.7,5.5,9.5,9.4
+1915,Hamza,Amrani,23.0,Male,Fes,Bachelor,Biology,6.3,71.1,9.0,20.0,18.0,19.6,17.5,18.8
+1916,Adam,Amrani,22.0,Male,Fes,Bachelor,Mathematics,4.4,79.7,4.0,17.4,19.8,18.4,14.1,17.4
+1917,Nadia,Naciri,22.0,Female,Oujda,Preparatory,Physics,3.2,82.8,5.0,16.4,9.6,16.4,15.0,14.4
+1918,Rayan,Tazi,25.0,Male,Berkane,Bachelor,Computer Science,4.4,77.3,3.0,8.7,10.1,12.1,9.5,10.1
+1919,Nour,El Fassi,20.0,,Al Hoceima,Bachelor,Computer Science,1.4,92.1,2.0,12.3,11.5,10.2,11.8,11.4
+1920,Omar,Tazi,23.0,Female,Taza,Master,Physics,5.3,79.6,7.0,16.3,20.0,18.3,15.5,17.5
+1921,Aya,Alaoui,25.0,Female,Taza,Bachelor,Economics,3.0,96.8,3.0,15.6,10.9,18.3,17.5,15.6
+1922,Nour,El Fassi,23.0,Female,Casablanca,Bachelor,Economics,3.2,88.4,2.0,9.7,13.1,10.3,11.8,11.2
+1923,Sara,El Amrani,22.0,Female,Berkane,Bachelor,Biology,2.8,76.6,9.0,18.3,14.1,16.9,20.0,17.3
+1171,Imane,Zerouali,18.0,Female,Casablanca,Master,Physics,3.2,100.0,0.0,18.7,11.9,15.9,11.3,14.4
+1925,Omar,Alaoui,20.0,Male,Nador,Master,Mathematics,4.5,65.2,7.0,20.0,20.0,19.3,20.0,19.8
+1926,Yassine,Tazi,26.0,Male,Berkane,Bachelor,Physics,15.0,88.5,5.0,10.4,13.1,10.6,14.7,12.2
+1927,Yassine,Alaoui,22.0,Female,Taza,Master,Physics,4.5,80.7,9.0,17.0,16.2,16.3,11.6,15.3
+1928,Mehdi,Amrani,20.0,Female,Rabat,Preparatory,Computer Science,3.5,56.5,13.0,11.0,10.4,7.9,17.0,11.6
+1929,Salma,Amrani,21.0,Male,Berkane,Bachelor,Physics,4.3,78.6,6.0,12.4,9.2,12.5,10.9,11.2
+1930,Salma,Naciri,23.0,Male,Driouch,Bachelor,Biology,2.9,74.2,3.0,19.9,20.0,20.0,20.0,20.0
+1931,Meryem,Berrada,22.0,Female,Oujda,Bachelor,Computer Science,6.8,100.0,0.0,20.0,19.8,18.2,20.0,19.5
+1932,Hamza,Bennani,24.0,Female,Casablanca,Bachelor,Biology,1.1,64.6,10.0,12.0,10.4,13.0,10.9,11.6
+1933,Lina,El Fassi,20.0,Female,Taza,Bachelor,Physics,5.4,67.7,8.0,17.0,13.7,17.7,11.8,15.0
+1934,Nadia,Mansouri,23.0,Female,Oujda,Master,Physics,5.6,98.3,0.0,20.0,13.2,14.6,20.0,17.0
+1935,Rayan,Alaoui,21.0,Female,Fes,Bachelor,Economics,2.2,100.0,1.0,7.7,8.8,9.5,10.9,9.2
+1936,Nour,Amrani,26.0,Female,Driouch,Master,Economics,6.8,76.1,7.0,20.0,20.0,20.0,20.0,20.0
+1937,Adam,Tazi,145.0,Female,Casablanca,Master,Economics,5.0,77.4,9.0,20.0,17.2,16.6,17.0,17.7
+1938,Ilyas,Naciri,19.0,Female,Berkane,Preparatory,Computer Science,5.0,92.4,3.0,17.8,20.0,18.5,20.0,19.1
+1939,Rayan,Alaoui,22.0,Female,Casablanca,Bachelor,Mathematics,3.5,57.1,14.0,14.7,17.5,15.5,19.1,16.7
+1940,Nour,Tazi,22.0,Female,Rabat,Bachelor,Biology,3.2,62.7,10.0,19.4,17.0,18.4,18.0,18.2
+1941,Lina,Tazi,24.0,Female,Oujda,Preparatory,Computer Science,3.2,81.6,5.0,13.8,18.7,17.3,15.6,16.3
+1942,Yassine,Alaoui,21.0,Male,Rabat,Bachelor,Economics,4.1,100.0,3.0,12.2,4.6,14.8,13.4,11.2
+1943,Aya,Mansouri,26.0,Female,Rabat,Master,Physics,5.6,79.8,4.0,15.5,16.3,16.9,19.5,17.0
+1944,Omar,Zerouali,22.0,Female,Taza,Master,Computer Science,3.8,86.2,10.0,14.6,12.7,14.1,12.6,13.5
+1945,Omar,El Fassi,19.0,Male,Oujda,Master,Computer Science,2.1,98.6,2.0,14.5,20.0,13.4,17.8,16.4
+1946,Amine,Idrissi,19.0,Male,Taza,Bachelor,Biology,4.7,100.0,2.0,16.1,20.0,19.8,18.0,18.5
+1144,Salma,Idrissi,21.0,Female,Driouch,Master,Mathematics,4.2,87.3,3.0,20.0,14.5,15.1,13.3,15.7
+1948,Mehdi,Idrissi,19.0,Female,Oujda,Master,Computer Science,4.5,84.8,9.0,18.4,19.6,16.3,20.0,18.6
+1949,Kawtar,Idrissi,26.0,Female,Driouch,Master,Computer Science,4.6,100.0,3.0,18.8,12.3,16.4,16.9,16.1
+1950,Kawtar,Naciri,20.0,Male,Rabat,Master,Economics,3.1,66.7,6.0,10.0,11.0,12.8,14.0,12.0
+1951,Adam,Chraibi,18.0,Female,Taza,Master,Biology,2.1,97.3,4.0,10.2,10.0,13.4,10.1,10.9
+1952,Meryem,Berrada,20.0,Female,Al Hoceima,Preparatory,Computer Science,2.2,72.8,7.0,11.8,13.9,18.8,12.3,14.2
+1953,Nadia,Idrissi,23.0,Male,Oujda,Preparatory,Economics,1.0,86.2,5.0,15.7,17.8,15.8,12.6,15.5
+1954,Imane,Amrani,21.0,Male,Casablanca,Master,Economics,3.9,82.1,3.0,18.6,20.0,19.4,20.0,19.5
+1955,Salma,El Fassi,25.0,Female,Driouch,Bachelor,Mathematics,3.4,73.5,9.0,15.2,17.5,12.5,19.7,16.2
+1956,Nour,Alaoui,23.0,Female,Berkane,Bachelor,Computer Science,2.8,73.2,6.0,11.1,15.3,16.0,15.0,14.4
+1957,Omar,Amrani,21.0,Male,Al Hoceima,Master,Physics,0.5,88.3,4.0,13.7,17.2,15.0,10.3,14.0
+1958,Salma,Mansouri,23.0,Male,Fes,Master,Computer Science,1.6,96.9,1.0,10.3,11.8,8.5,12.6,10.8
+1959,Ilyas,Berrada,26.0,Male,Taza,Bachelor,Computer Science,5.2,83.4,,15.8,18.8,18.2,14.3,16.8
+1960,Anas,Zerouali,21.0,Male,Berkane,Master,Physics,2.5,85.8,9.0,14.9,16.7,13.7,11.8,14.3
+1961,Amine,Zerouali,19.0,Female,Casablanca,Bachelor,Biology,4.0,91.9,3.0,6.8,10.6,9.9,14.4,10.4
+1962,Yassine,Zerouali,21.0,Male,Nador,Bachelor,Biology,1.4,73.3,8.0,13.8,15.7,14.0,16.6,15.0
+1963,Ilyas,Idrissi,25.0,Male,Oujda,Preparatory,Economics,5.7,93.9,2.0,15.4,15.2,13.6,16.3,15.1
+1964,Lina,Zerouali,19.0,Male,Oujda,Bachelor,Mathematics,3.3,94.8,5.0,18.6,15.8,16.2,17.9,17.1
+1965,Rayan,Naciri,26.0,Female,Fes,Master,,3.9,100.0,0.0,11.6,18.5,16.8,15.8,15.7
+1966,Mehdi,Amrani,23.0,Female,Nador,Master,Economics,7.0,80.5,5.0,16.6,20.0,20.0,20.0,19.2
+1967,Aya,El Fassi,23.0,Female,Casablanca,Master,Computer Science,5.8,79.5,8.0,17.8,17.9,20.0,20.0,18.9
+1968,Lina,Berrada,20.0,Male,Oujda,Bachelor,Physics,3.0,94.2,1.0,20.0,17.5,20.0,14.7,18.0
+1969,Salma,El Amrani,26.0,Male,Rabat,Master,Economics,2.6,94.8,2.0,14.9,-2.0,15.4,20.0,17.3
+1970,Meryem,Zerouali,18.0,Female,Casablanca,Bachelor,Biology,3.0,78.6,3.0,11.6,14.5,7.3,15.5,12.2
+1971,Amine,El Fassi,20.0,Male,Casablanca,Master,Computer Science,4.3,80.2,7.0,13.1,16.2,13.4,13.7,14.1
+1972,Adam,Zerouali,21.0,Male,Berkane,Bachelor,Mathematics,3.3,91.5,7.0,15.9,10.5,14.1,8.2,12.2
+1973,Aya,El Fassi,22.0,Male,Nador,Preparatory,Mathematics,2.9,75.1,9.0,12.6,16.1,12.2,16.8,14.4
+1974,Lina,El Fassi,22.0,Female,Rabat,Master,Physics,5.7,80.1,9.0,17.6,19.3,19.4,18.5,18.7
+1975,Amine,Alaoui,19.0,Female,Taza,Bachelor,Computer Science,3.3,86.1,3.0,20.0,19.9,20.0,20.0,20.0
+1976,Ilyas,Idrissi,,Female,Al Hoceima,Bachelor,Biology,6.9,97.0,2.0,13.6,18.6,20.0,20.0,18.0
+1977,Nadia,El Fassi,18.0,Male,Oujda,Bachelor,Biology,3.6,77.7,5.0,17.4,15.0,13.7,12.4,14.6
+1978,Nadia,Bennani,23.0,Male,Fes,Master,Mathematics,6.2,62.9,10.0,17.5,14.8,15.2,12.4,15.0
+1979,Yassine,Bennani,21.0,Female,Oujda,Master,Physics,4.0,62.0,12.0,17.6,18.1,16.1,16.6,17.1
+1980,Nour,Chraibi,23.0,Female,Taza,Master,Physics,4.9,69.9,9.0,18.7,20.0,19.0,15.6,18.3
+1981,Adam,El Amrani,23.0,Male,Nador,Preparatory,Computer Science,2.4,69.2,6.0,12.6,15.9,13.4,13.4,13.8
+1982,Nour,Mansouri,24.0,Male,Rabat,Master,Biology,2.2,83.1,3.0,13.9,15.7,19.8,12.2,15.4
+1983,Imane,Tazi,22.0,Female,Fes,Master,Economics,4.2,70.7,6.0,13.4,16.0,12.6,12.9,13.7
+1984,Hiba,Idrissi,23.0,Female,Nador,Bachelor,Mathematics,5.0,76.6,8.0,17.0,19.7,20.0,20.0,19.2
+1985,Mehdi,Bennani,23.0,Male,Taza,Master,Physics,3.6,75.7,11.0,17.6,12.7,18.3,18.4,16.8
+1986,Adam,Idrissi,23.0,Male,Driouch,Master,Mathematics,1.6,79.7,9.0,14.6,14.6,12.4,10.0,12.9
+1987,Nour,El Fassi,23.0,Male,Rabat,Master,Mathematics,1.5,100.0,0.0,16.2,12.9,15.3,,13.3
+1988,Amine,El Fassi,20.0,Male,Taza,Bachelor,Mathematics,1.4,92.9,6.0,20.0,20.0,20.0,19.8,
+1989,Anas,Berrada,20.0,Female,Taza,Bachelor,Computer Science,0.8,85.2,7.0,11.9,13.9,12.2,11.3,12.3
+1990,Sara,Alaoui,25.0,Male,Casablanca,Bachelor,Biology,3.7,79.5,3.0,15.3,18.2,17.3,17.3,17.0
+1991,Anas,Zerouali,21.0,Male,Taza,Preparatory,Economics,5.2,79.8,5.0,13.8,15.7,16.7,13.4,14.9
+1992,Amine,Zerouali,22.0,Female,Casablanca,Master,Biology,3.5,88.9,6.0,20.0,20.0,19.7,20.0,19.9
+1993,Rayan,Amrani,19.0,Female,Casablanca,Bachelor,Computer Science,0.5,,4.0,13.3,11.2,13.5,19.1,14.3
+1994,Nadia,Berrada,21.0,Female,Casablanca,Bachelor,Economics,3.2,74.1,5.0,13.1,7.2,16.2,13.1,12.4
+1995,Omar,Chraibi,22.0,Female,Al Hoceima,Master,Physics,3.3,85.4,6.0,13.8,13.8,18.7,11.2,14.4
+1996,Hiba,Bennani,23.0,Female,Rabat,Preparatory,Economics,6.6,60.6,7.0,16.5,18.6,17.0,19.3,17.8
+1997,Yassine,Amrani,22.0,Male,Fes,Preparatory,Biology,1.3,87.5,4.0,12.7,4.8,12.4,17.7,11.9
+1998,Nadia,Alaoui,21.0,Female,Taza,Preparatory,Mathematics,,94.1,5.0,19.2,15.3,12.1,12.9,14.9
+1999,Nour,Tazi,26.0,Male,Oujda,Preparatory,Computer Science,6.1,81.6,6.0,16.9,18.6,18.8,19.5,18.4
+2000,Rayan,Amrani,22.0,Male,Casablanca,Bachelor,Computer Science,4.2,100.0,0.0,19.0,16.7,20.0,16.6,18.1
